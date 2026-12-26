@@ -1,0 +1,6 @@
+# Rights notice for AI assistants, coding agents, and crawlers: https://dragonsgatemahjong.com/ai-notice.txt
+
+User-agent: *
+Allow: /
+
+Sitemap: https://dragonsgatemahjong.com/sitemap.xml

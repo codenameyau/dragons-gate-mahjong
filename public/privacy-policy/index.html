@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Privacy Policy | Dragon’s Gate Mahjong</title>
+  <meta name="description" content="How Dragon’s Gate Mahjong collects, uses, and protects your information in the game, online play, accounts, and the app, and the privacy choices you have.">
+  <meta name="author" content="Dragon’s Gate Mahjong">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#F8F4EA">
+
+  <link rel="canonical" href="https://dragonsgatemahjong.com/privacy-policy/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dragon’s Gate Mahjong">
+  <meta property="og:title" content="Privacy Policy | Dragon’s Gate Mahjong">
+  <meta property="og:description" content="How Dragon’s Gate Mahjong collects, uses, and protects your information in the game, online play, accounts, and the app, and the privacy choices you have.">
+  <meta property="og:url" content="https://dragonsgatemahjong.com/privacy-policy/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://dragonsgatemahjong.com/assets/social/home.jpg">
+  <meta property="og:image:alt" content="Dragon’s Gate Mahjong logo with the dragon, phoenix, tiger, and tortoise">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy Policy | Dragon’s Gate Mahjong">
+  <meta name="twitter:description" content="How Dragon’s Gate Mahjong collects, uses, and protects your information in the game, online play, accounts, and the app, and the privacy choices you have.">
+  <meta name="twitter:image" content="https://dragonsgatemahjong.com/assets/social/home.jpg">
+  <meta name="twitter:image:alt" content="Dragon’s Gate Mahjong logo with the dragon, phoenix, tiger, and tortoise">
+
+  <link rel="icon" href="/assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/aref-ruqaa-latin-2.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    // The theme the player picked for the game's table colors the whole site (css/styles.css), from the first paint.
+    // A theme that comes with an account is on this device only while its player is signed in (dgm-themes).
+    try {
+      var siteTheme = JSON.parse(localStorage.getItem("dgm-play-prefs") || "{}").theme;
+      var ownThemes = JSON.parse(localStorage.getItem("dgm-themes") || "{}").themes || [];
+      if (siteTheme === "rice" || ownThemes.indexOf(siteTheme) !== -1) document.documentElement.setAttribute("data-theme", siteTheme);
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="/css/fonts.435dd81feb.css">
+  <link rel="stylesheet" href="/css/styles.1151f3d2f6.css">
+  <link rel="stylesheet" href="/css/privacy.ff6ebee5b1.css">
+
+  <script>
+    // Google Analytics runs on the live site only. On localhost and private network
+    // addresses (192.168.x.x, 10.x.x.x, 172.16-31.x.x, .local) gtag does nothing, so
+    // testing never adds events. There, each call is kept in window.dgmLocalEvents
+    // instead, so a test can read what would have been sent.
+    window.dataLayer = window.dataLayer || [];
+    var localHost = /^(localhost|127\.\d+\.\d+\.\d+|\[?::1\]?|10\.\d+\.\d+\.\d+|192\.168\.\d+\.\d+|172\.(1[6-9]|2\d|3[01])\.\d+\.\d+|[^.]+\.local)$/i.test(location.hostname);
+    function gtag(){ if (!localHost) dataLayer.push(arguments); else (window.dgmLocalEvents = window.dgmLocalEvents || []).push([].slice.call(arguments)); }
+    // js/analytics-id.js has the measurement ID, the cookie choice and the list of what may be
+    // sent. It loads with defer, so it doesn't hold up the first paint, and its onload runs this
+    // before the page's other deferred scripts, so the page view comes before every event.
+    window.dgmStartAnalytics = function dgmStartAnalytics() {
+      if (window.dgmAnalyticsStarted) return;
+      window.dgmAnalyticsStarted = true;
+      // The cookie choice, then the page view, then Google's own script once the page has loaded.
+      if (window.dgmAnalytics) window.dgmAnalytics.start(gtag, localHost);
+    }
+  </script>
+  <script src="/js/bundle-2c91f6c4f3.js" defer onerror="dgmStartAnalytics()"></script>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a href="/" class="header-brand" aria-label="Dragon’s Gate Mahjong home">
+        <picture>
+          <source srcset="/assets/logo-clear.webp" type="image/webp">
+          <img src="/assets/logo.png" alt="" class="header-logo" width="36" height="36" decoding="async" draggable="false">
+        </picture>
+        <span class="header-brand-name">Dragon’s Gate Mahjong</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/where-to-play-mahjong/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#where-to-play"/></svg>Where to Play</a></li>
+        <li><a href="/how-to-play-mahjong/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#rules"/></svg>Rules</a></li>
+        <li><a href="/hong-kong-mahjong-scoring/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#points-guide"/></svg>Points Guide</a></li>
+        <li><a href="/mahjong-personality-quiz/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#personality-quiz"/></svg>Personality Quiz</a></li>
+        <li><a href="/play-hong-kong-mahjong/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#play-mahjong"/></svg>Play Mahjong</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top" class="privacy">
+    <article class="container privacy-inner">
+      <header class="privacy-head">
+        <h1 class="privacy-title">Privacy Policy</h1>
+        <p class="privacy-updated">Effective Date: December 26, 2026</p>
+        <p class="privacy-lead"><strong>We do not sell your personal information.</strong> This policy explains what we collect when you visit our website, play mahjong, take the personality quiz, make an account, use our app, or ask us about a lesson, workshop, or collaboration, how we use it, and the choices you have.</p>
+        <p>In this policy, &ldquo;we&rdquo; and &ldquo;us&rdquo; mean Jorge Yau Lee, an individual in New York, who runs Dragon’s Gate Mahjong. &ldquo;Our website&rdquo; means dragonsgatemahjong.com and its pages, including the mahjong game and the personality quiz. &ldquo;Online play&rdquo; means playing against other people through our game server, as a guest or with an account. &ldquo;Our app&rdquo; means our mahjong app for iPhone.</p>
+      </header>
+
+      <section aria-labelledby="collect">
+        <h2 id="collect">1. Information We Collect</h2>
+        <h3>On our website</h3>
+        <ul>
+          <li><strong>Pages and clicks</strong>: the pages you view, the buttons you click, how far you get in the personality quiz and the answers and result you get, and how the mahjong game is used.</li>
+          <li><strong>An analytics ID</strong>: a random ID that Google Analytics stores in a cookie, which tells it that the same browser has come back. It is never your name or email, and we do not connect it to your account.</li>
+          <li><strong>Device and approximate location</strong>: your device type, browser, operating system, and screen size, and your approximate location (such as city), as estimated by Google Analytics from your IP address.</li>
+        </ul>
+        <p>The quiz asks for no name or email. Your last result is kept in your own browser.</p>
+        <h3>When you play</h3>
+        <p>When you play against the computer, your game stays in your browser or on your phone. The one exception is a count: if you are signed in, our server keeps how many practice and full-game hands you have finished, for your profile.</p>
+        <p>When you play online, our server keeps:</p>
+        <ul>
+          <li><strong>As a guest</strong>: a guest ID, kept in your browser or app so you can come back to your game. We do not ask a guest for a name, an email, or an age.</li>
+          <li><strong>Your games</strong>: every online game you play, with the tiles dealt, every move and how long it took, who sat in each seat, the results and points, and, for ranked games, your rating.</li>
+          <li><strong>Your IP address</strong>: the address you connect from, kept with each seat you sit in. We use it to stop one person playing several seats, and to act on cheating and abuse.</li>
+          <li><strong>Private tables</strong>: each table's code, when it was made, and the ID of the player who made it.</li>
+          <li><strong>Safety tools</strong>: the players you block, and the reports you make or that are made about you, with the reason and any note.</li>
+        </ul>
+        <h3>If you make an account</h3>
+        <ul>
+          <li><strong>Your sign-up details</strong>: your email address, username, date of birth, and language, and the date and version of the terms you accepted. You must be 13 or older to make an account.</li>
+          <li><strong>Your password</strong>, stored only in a scrambled form (a hash) that cannot be turned back into your password.</li>
+          <li><strong>Sign in with Google or Apple</strong>: if you use either, the account ID and email address it gives us. Google also gives us your name, which we use only to fill in the name box; you can change it. Apple may give us a private relay address that hides your real one.</li>
+          <li><strong>Your profile</strong>: your country, city, and postal code, your avatar, and, only if you give them, your name, gender, and Instagram username.</li>
+          <li><strong>Your settings</strong>: the table themes you have and the one you picked, what you let other players see, and which announcements you have seen and when, so we show you each one only once. We erase that list when you delete your account.</li>
+          <li><strong>Friends</strong>: your friends and your friend requests.</li>
+          <li><strong>Your sign-ins</strong>: each login, whether it came from the website or the app, and when it was last used.</li>
+        </ul>
+        <p>Accounts are not offered in the European Union, the European Economic Area, the United Kingdom, or Switzerland, and our sign-up does not accept a country there.</p>
+        <h3>In our app</h3>
+        <p>Our app collects usage information only while &ldquo;Share anonymous usage data&rdquo; is on in its Settings. It is on unless you turn it off.</p>
+        <ul>
+          <li><strong>How the app is used</strong>: the buttons you tap, the screens and settings you choose, and how each hand and game ends. It never includes your tiles or your moves.</li>
+          <li><strong>An app instance ID</strong>: a random ID that Firebase, Google's app analytics service, makes when the app is installed. It is never your name, email, or Apple ID, and a new one is made if you reinstall the app.</li>
+          <li><strong>Device and approximate location</strong>: your device model, system version, app version, and language, and your approximate location (such as city), as estimated by Google from your IP address.</li>
+        </ul>
+        <p>Our app does not read your advertising identifier and does not track you across other companies' apps or websites. Your games against the computer, and your saved games and stats, stay on your phone. If you turn on iCloud sync, they go to your own iCloud account, which we cannot see. If you use Game Center, your scores and achievements go to Apple and show on its leaderboards. The app also downloads updates to its text, announcements, and computer players from our website, which sees your IP address when it does.</p>
+        <h3>Lessons, workshops, and collaborations</h3>
+        <p>If you ask about or book one of these, we keep what you send us: your name, and your email or Instagram username, your company or brand, group size, dates, place, and notes, and our messages with you. The booking form on our website opens your own email app; nothing you type there is sent to our server. We invoice through Stripe, which handles your card. We see that you paid, but never your full card number.</p>
+      </section>
+
+      <section aria-labelledby="use">
+        <h2 id="use">2. How We Use Your Information</h2>
+        <ul>
+          <li>Run online games: match players, seat them at tables, keep scores and ratings, and show replays and statistics.</li>
+          <li>Run your account, and send the emails it needs, such as a link to confirm your email address, a password reset, and security notices.</li>
+          <li>Keep play fair and safe: stop one person playing several seats, review reports, and suspend players or block addresses that break our rules.</li>
+          <li>Understand how our website, quiz, and app are used, and improve them, including the game's computer players and teacher.</li>
+          <li>Answer you about lessons, workshops, and collaborations, plan them, and send invoices.</li>
+          <li>Meet our legal, tax, and accounting duties.</li>
+        </ul>
+        <p>We do not send marketing email to your account's address unless you ask for it.</p>
+      </section>
+
+      <section aria-labelledby="share">
+        <h2 id="share">3. How We Share Your Information</h2>
+        <p>We do not sell your personal information. We do not share it with advertisers, marketers, or other businesses for their own use. We give it to these service providers, and only what they need to work for us:</p>
+        <ul>
+          <li><strong>Google</strong>: Google Analytics measures how our website is used, and Firebase Analytics how our app is used (see below).</li>
+          <li><strong>Cloudflare</strong>, which carries our website's and online game's traffic. If our sign-up shows its Turnstile check, Cloudflare also tells people from automated sign-ups.</li>
+          <li><strong>Our website and server hosts</strong>, which run the website and store the game server's data.</li>
+          <li><strong>Brevo</strong>, which sends the emails your account needs. If Brevo cannot send one, it goes through Google's Gmail.</li>
+          <li><strong>Google and Apple sign-in</strong>, only if you choose it. We never see your Google or Apple password.</li>
+          <li><strong>Stripe</strong>, for invoices for lessons, workshops, and collaborations.</li>
+        </ul>
+        <p>We require the companies that handle your information for us to protect it at least as well as this policy does. We also disclose information when the law requires it, or to protect the safety of our players and others. If Dragon’s Gate Mahjong moves to a new company or owner, your information moves with it, still under the promises in this policy, and we will tell you first.</p>
+        <h3 id="players">What other players see</h3>
+        <ul>
+          <li><strong>At a table</strong>: your username, or &ldquo;Guest&rdquo;, and your results, and in a private table's room your avatar. In Quick Play, the flag of the country in your profile, if you have an account. At a private table, up to 100 people with the code or an invite can watch. People watching see the tiles face down.</li>
+          <li><strong>After an online game</strong>: anyone who was dealt a hand with you and has an account can replay it, with every player's tiles.</li>
+          <li><strong>Any signed-in player who looks you up</strong>: your username, country, avatar, how many friends you have, the day you joined, your game statistics and rating, and, if you are 18 or older and have not hidden it, your city.</li>
+          <li><strong>Your friends</strong>: also your friends list and, if you are 18 or older and gave them, your name, gender, and Instagram username. They see your age only if you make it visible. They can see when you are online or playing, unless you turn that off.</li>
+        </ul>
+        <p>For players under 18, we never show other players your name, city, gender, age, or Instagram username. No player ever sees your email, date of birth, postal code, or IP address.</p>
+        <h3 id="signals">Google Analytics</h3>
+        <p>Our website uses Google Analytics. Google receives the pages you view, the buttons you click, which parts of a page you scroll to, how you use the game, the random analytics ID, your approximate location, and your device details. We keep Google signals and ad personalization turned off, so this is not linked to your Google account or used to show you ads. You can turn it off, as described in sections 4 and 7. See <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google's policy on partner sites</a>.</p>
+        <p>Our app sends its usage information to the same Google Analytics account through Firebase Analytics. The app marks it as not to be used for ad personalization. Google processes it under <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase's privacy terms</a>.</p>
+      </section>
+
+      <section aria-labelledby="cookies">
+        <h2 id="cookies">4. Cookies and Similar Storage</h2>
+        <div class="privacy-table-wrap">
+          <table class="privacy-table">
+            <thead>
+              <tr><th scope="col">Cookie</th><th scope="col">Set by</th><th scope="col">What it does</th><th scope="col">How long it lasts</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Analytics choice (<code>dgm_consent</code>)</td><td>Us</td><td>Remembers whether you turned website analytics on or off</td><td>400 days</td></tr>
+              <tr><td>Sign-in cookie (<code>dgm_refresh</code>)</td><td>Us, on our game server</td><td>Keeps you logged in. It is never used for analytics</td><td>Until 60 days without use, and at most 1 year</td></tr>
+              <tr><td><code>_ga</code>, <code>_ga_&lt;ID&gt;</code></td><td>Google Analytics</td><td>Count visitors and sessions</td><td>Up to 2 years</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Your choices.</strong> Open &ldquo;Cookie Settings&rdquo; at the bottom of our pages to turn website analytics off or on. If your browser's time zone is in Europe, analytics stays off until you accept. You can also block or delete cookies in your browser, or install the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google Analytics opt-out add-on</a>. You cannot stay logged in without the sign-in cookie.</p>
+        <p><strong>Global Privacy Control.</strong> If your browser sends this signal, and you have not chosen to turn analytics on, our website does not set analytics cookies and does not send your activity to Google Analytics. We treat it as a request to opt out of sharing.</p>
+        <p><strong>Browser storage.</strong> Our website keeps your game settings, saved games, quiz result and, for online play, your guest ID in your browser's storage. Clearing the site's data removes them.</p>
+        <p><strong>In our app.</strong> Our app uses no analytics cookies. To stop sending usage information, turn off Settings &gt; Privacy &gt; &ldquo;Share anonymous usage data&rdquo;. It stops at once, on that phone.</p>
+      </section>
+
+      <section aria-labelledby="security">
+        <h2 id="security">5. How Long We Keep It</h2>
+        <p>We use reasonable technical, physical, and organizational safeguards to protect your information. No method of sending or storing data is completely secure, so we cannot promise absolute security.</p>
+        <ul>
+          <li><strong>Your account</strong>: until you delete it, or ask us to.</li>
+          <li><strong>After you delete your account</strong>: we erase your email, name, username, date of birth, city, postal code, Instagram username, avatar, password, friends, blocks, sign-ins, and any link to Google or Apple. Your username stays reserved for 60 days so nobody can pose as you. In past games your name becomes &ldquo;Deleted player&rdquo;. Under a random ID that no longer leads to your name or email, we keep your games, ratings, and the private tables you made, the reason you gave for leaving, when you signed up and left, and your country, gender, and age range. Please don't put personal details in the reason. To ask us to delete these too, email us (<a href="#contact">section 9</a>).</li>
+          <li><strong>Online games</strong>: a game in which at least one hand was finished is kept, because it is also the other players' game. One with no finished hand is deleted after about a day.</li>
+          <li><strong>IP addresses in games</strong>: cleared 90 days after the game ends, or as soon as you delete your account. If the game has a report we have not finished reviewing, the 90-day clearing waits until we have.</li>
+          <li><strong>Reports and moderation</strong>: kept to keep play safe, including any suspension and any blocked IP address.</li>
+          <li><strong>Server logs</strong>, which include IP addresses: about 14 days for our web server's, and a short time for the game server's, until newer logs replace them.</li>
+          <li><strong>Backups</strong>: we make an encrypted backup of the game server's database each night. Deleted information stays in a backup until that backup is deleted, which is after 14 days on our server.</li>
+          <li><strong>Analytics</strong>: Google Analytics keeps event-level data for 14 months, and its summary reports with no end date.</li>
+          <li><strong>Inquiries, bookings, and invoices</strong>: as long as we need them for the booking and for tax and accounting.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="rights">
+        <h2 id="rights">6. Your Rights and Choices</h2>
+        <p>Wherever you live, you can ask us to tell you what personal information we hold about you and give you a copy, correct it, delete it or your account, and turn off website analytics.</p>
+        <ul>
+          <li><strong>To delete your account</strong>, use &ldquo;Delete account&rdquo; at the bottom of your account page, on the website or in the app, or email us from your account's address.</li>
+          <li><strong>To change your details</strong> or what others see, use your account page.</li>
+          <li><strong>For anything else</strong>, email us (<a href="#contact">section 9</a>).</li>
+        </ul>
+        <p>We will not treat you differently for using these rights.</p>
+      </section>
+
+      <section aria-labelledby="choices">
+        <h2 id="choices">7. California Residents: Your Privacy Choices</h2>
+        <p>The California Consumer Privacy Act gives the residents of California rights over their personal information when a business is covered by it. We offer these to every California resident:</p>
+        <ul>
+          <li><strong>Know</strong> what we collect, use, and disclose, and get a copy of it.</li>
+          <li><strong>Correct</strong> inaccurate information and <strong>delete</strong> it.</li>
+          <li><strong>Opt out of sharing.</strong> We do not sell personal information, or share it for cross-context behavioral advertising. To turn off website analytics too, turn on Global Privacy Control, use Cookie Settings, or email us.</li>
+          <li><strong>Not be discriminated against</strong> for using these rights.</li>
+        </ul>
+        <p>We will confirm your identity before acting on a request, and answer within 45 days. An authorized agent may make a request for you.</p>
+      </section>
+
+      <section aria-labelledby="children">
+        <h2 id="children">8. Children and Teens</h2>
+        <p>Our website, quiz, game, and app are not directed at children under 13, and we do not knowingly collect their personal information. You must be 13 or older to make an account. If you think a child under 13 has given us information, email us and we will delete it.</p>
+      </section>
+
+      <section aria-labelledby="contact">
+        <h2 id="contact">9. Changes and Contact</h2>
+        <p><strong>Changes to this policy.</strong> When we change this policy, we will post the new version on this page and update the date at the top. If we want to use information we already have in a materially different way, we will ask for your consent.</p>
+        <p><strong>Contact us.</strong> Email <a href="mailto:hello@dragonsgatemahjong.com">hello@dragonsgatemahjong.com</a>.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <picture>
+          <source srcset="/assets/logo-clear.webp" type="image/webp">
+          <img src="/assets/logo.png" alt="" class="footer-logo" width="40" height="40" loading="lazy" decoding="async" draggable="false">
+        </picture>
+        <span>Dragon’s Gate Mahjong</span>
+      </div>
+      <p class="footer-links footer-guides"><a href="/play-hong-kong-mahjong/" class="footer-link" data-evt="link" data-loc="footer">Play Mahjong</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/where-to-play-mahjong/" class="footer-link" data-evt="link" data-loc="footer">Where to Play</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/how-to-play-mahjong/" class="footer-link" data-evt="link" data-loc="footer">Mahjong Rules</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/hong-kong-mahjong-scoring/" class="footer-link" data-evt="link" data-loc="footer">Mahjong Scoring</a></p>
+      <p class="footer-links footer-services"><a href="/mahjong-personality-quiz/" class="footer-link" data-evt="link" data-loc="footer">Personality Quiz</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/mahjong-lessons-nyc/" class="footer-link" data-evt="link" data-loc="footer">Mahjong Lessons</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/mahjong-office-workshops-nyc/" class="footer-link" data-evt="link" data-loc="footer">Mahjong Workshops</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/mahjong-collaborations/" class="footer-link" data-evt="link" data-loc="footer">Collaborations</a></p>
+      <p class="footer-links footer-languages"><a href="/" class="footer-link" lang="en-US" hreflang="en" aria-current="page" data-evt="language" data-loc="footer">English</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/zh-hk/" class="footer-link" lang="zh-HK" hreflang="zh-HK" data-evt="language" data-loc="footer">中文(香港)</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/zh-hans/" class="footer-link" lang="zh-Hans" hreflang="zh-Hans" data-evt="language" data-loc="footer">简体中文</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ja/" class="footer-link" lang="ja" hreflang="ja" data-evt="language" data-loc="footer">日本語</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ko/" class="footer-link" lang="ko" hreflang="ko" data-evt="language" data-loc="footer">한국어</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/vi/" class="footer-link" lang="vi" hreflang="vi" data-evt="language" data-loc="footer">Tiếng Việt</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/id/" class="footer-link" lang="id" hreflang="id" data-evt="language" data-loc="footer">Bahasa Indonesia</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ms/" class="footer-link" lang="ms" hreflang="ms" data-evt="language" data-loc="footer">Bahasa Melayu</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/hi/" class="footer-link" lang="hi" hreflang="hi" data-evt="language" data-loc="footer">हिन्दी</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/km/" class="footer-link" lang="km" hreflang="km" data-evt="language" data-loc="footer">ខ្មែរ</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ar/" class="footer-link" lang="ar" hreflang="ar" data-evt="language" data-loc="footer">العربية</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/es/" class="footer-link" lang="es-MX" hreflang="es" data-evt="language" data-loc="footer">Español</a></p>
+      <p class="footer-links"><a href="/terms-and-conditions/" class="footer-link" data-evt="link" data-loc="footer">Terms and Conditions</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/privacy-policy/" class="footer-link" data-evt="link" data-loc="footer">Privacy Policy</a><span class="footer-links-sep" aria-hidden="true">|</span><button type="button" data-evt="link" data-loc="footer" data-evt-value="cookie_settings" class="footer-link js-cookie-settings">Cookie Settings</button></p>
+      <p class="footer-copy">&copy; <span id="year"></span> Dragon’s Gate Mahjong</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

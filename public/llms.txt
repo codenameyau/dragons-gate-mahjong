@@ -1,0 +1,44 @@
+# Dragon’s Gate Mahjong
+
+> Dragon’s Gate Mahjong is a free online Hong Kong mahjong game for the web and iPhone, with private lessons, workshops, and brand collaborations in New York City. Play four-player Hong Kong (Cantonese) mahjong in the browser against computer players or with friends, with a teacher who explains each move.
+
+## Play
+
+- [Play mahjong online free](https://dragonsgatemahjong.com/play-hong-kong-mahjong/): four-player Hong Kong mahjong against three computer players, with a teacher who suggests discards, a guided lesson, real faan scoring (3 faan minimum, 13 faan limit), autosave, and offline play.
+- [Dragon’s Gate Mahjong for iPhone](https://apps.apple.com/us/app/id6841784611): the same game as an app.
+
+## Where to play in person
+
+- [Where to play mahjong](https://dragonsgatemahjong.com/where-to-play-mahjong/): Hong Kong style mahjong clubs, open play, and meetups across the United States by metro area, New York, Los Angeles, and San Francisco first, with days, places, prices, and links.
+
+## Learn
+
+- [How to play mahjong](https://dragonsgatemahjong.com/how-to-play-mahjong/): the 144 tiles, setup, turns, chow, pung, and kong, winning, faan, and payouts.
+- [Mahjong Points Guide](https://dragonsgatemahjong.com/hong-kong-mahjong-scoring/): every Hong Kong scoring pattern and its faan, a free faan calculator, and faan-to-points tables.
+- In Indonesian (Bahasa Indonesia): [Belajar dan Main Mahjong Hong Kong](https://dragonsgatemahjong.com/id/), [Cara Bermain Mahjong](https://dragonsgatemahjong.com/id/cara-bermain-mahjong/), [Panduan Poin Mahjong](https://dragonsgatemahjong.com/id/poin-mahjong-hongkong/), [Main Mahjong](https://dragonsgatemahjong.com/id/main-mahjong-online/), [Kamu Tile Mahjong yang Mana?](https://dragonsgatemahjong.com/id/kuis-kepribadian-mahjong/).
+- In Malay (Bahasa Melayu): [Belajar dan Main Mahjong Hong Kong](https://dragonsgatemahjong.com/ms/), [Cara Main Mahjong](https://dragonsgatemahjong.com/ms/cara-main-mahjong/), [Panduan Mata Mahjong](https://dragonsgatemahjong.com/ms/mata-mahjong-hong-kong/), [Main Mahjong](https://dragonsgatemahjong.com/ms/main-mahjong-online/), [Kau Jubin Mahjong Yang Mana?](https://dragonsgatemahjong.com/ms/kuiz-personaliti-mahjong/).
+- In Hong Kong Chinese (中文(香港)): [香港麻雀，邊學邊玩](https://dragonsgatemahjong.com/zh-hk/), [麻雀點玩](https://dragonsgatemahjong.com/zh-hk/how-to-play-mahjong/), [麻雀計番教學](https://dragonsgatemahjong.com/zh-hk/hong-kong-mahjong/), [打麻雀](https://dragonsgatemahjong.com/zh-hk/play-hong-kong-mahjong/), [你係邊隻麻雀牌？](https://dragonsgatemahjong.com/zh-hk/mahjong-personality-quiz/).
+- In Simplified Chinese (简体中文): [香港麻将，边学边玩](https://dragonsgatemahjong.com/zh-hans/), [麻将怎么玩](https://dragonsgatemahjong.com/zh-hans/how-to-play-mahjong/), [麻将算番教程](https://dragonsgatemahjong.com/zh-hans/hong-kong-mahjong/), [打麻将](https://dragonsgatemahjong.com/zh-hans/play-hong-kong-mahjong/), [你是哪张麻将牌？](https://dragonsgatemahjong.com/zh-hans/mahjong-personality-quiz/).
+- In Japanese (日本語): [香港麻雀を覚えて遊ぼう](https://dragonsgatemahjong.com/ja/), [麻雀の遊び方](https://dragonsgatemahjong.com/ja/how-to-play-mahjong/), [麻雀の点数ガイド](https://dragonsgatemahjong.com/ja/hong-kong-mahjong/), [麻雀を打つ](https://dragonsgatemahjong.com/ja/play-hong-kong-mahjong/), [あなたは何の麻雀牌？](https://dragonsgatemahjong.com/ja/mahjong-personality-quiz/).
+- In Korean (한국어): [홍콩 마작 배우고 즐기기](https://dragonsgatemahjong.com/ko/), [마작 하는 법](https://dragonsgatemahjong.com/ko/how-to-play-mahjong/), [마작 점수 가이드](https://dragonsgatemahjong.com/ko/hong-kong-mahjong/), [마작 하기](https://dragonsgatemahjong.com/ko/play-hong-kong-mahjong/), [나는 어떤 마작패일까?](https://dragonsgatemahjong.com/ko/mahjong-personality-quiz/).
+- In Vietnamese (Tiếng Việt): [Học và chơi mạt chược Hồng Kông](https://dragonsgatemahjong.com/vi/), [Cách chơi mạt chược](https://dragonsgatemahjong.com/vi/cach-choi-mat-chuoc/), [Hướng dẫn tính điểm](https://dragonsgatemahjong.com/vi/cach-tinh-diem-mat-chuoc-hong-kong/), [Chơi mạt chược](https://dragonsgatemahjong.com/vi/choi-mat-chuoc-online/), [Bạn là quân mạt chược nào?](https://dragonsgatemahjong.com/vi/trac-nghiem-tinh-cach-mat-chuoc/).
+- In Hindi (हिन्दी): [हांगकांग माहजोंग सीखें और खेलें](https://dragonsgatemahjong.com/hi/), [माहजोंग कैसे खेलें](https://dragonsgatemahjong.com/hi/how-to-play-mahjong/), [माहजोंग अंक गाइड](https://dragonsgatemahjong.com/hi/hong-kong-mahjong/), [माहजोंग खेलें](https://dragonsgatemahjong.com/hi/play-hong-kong-mahjong/), [आप कौन-सी माहजोंग टाइल हैं?](https://dragonsgatemahjong.com/hi/mahjong-personality-quiz/).
+- In Khmer (ខ្មែរ): [រៀន និងលេងម៉ាចុងហុងកុង](https://dragonsgatemahjong.com/km/), [របៀបលេងម៉ាចុង](https://dragonsgatemahjong.com/km/how-to-play-mahjong/), [មគ្គុទ្ទេសក៍ពិន្ទុម៉ាចុង](https://dragonsgatemahjong.com/km/hong-kong-mahjong/), [លេងម៉ាចុង](https://dragonsgatemahjong.com/km/play-hong-kong-mahjong/), [តើអ្នកជាគ្រាប់ម៉ាចុងមួយណា?](https://dragonsgatemahjong.com/km/mahjong-personality-quiz/).
+- In Arabic (العربية): [تعلّم والعب ماهجونغ هونغ كونغ](https://dragonsgatemahjong.com/ar/), [طريقة لعب الماهجونغ](https://dragonsgatemahjong.com/ar/how-to-play-mahjong/), [دليل نقاط الماهجونغ](https://dragonsgatemahjong.com/ar/hong-kong-mahjong/), [العب ماهجونغ](https://dragonsgatemahjong.com/ar/play-hong-kong-mahjong/), [أي قطعة ماهجونغ أنت؟](https://dragonsgatemahjong.com/ar/mahjong-personality-quiz/).
+- In Spanish (Español): [Aprende y juega mahjong de Hong Kong](https://dragonsgatemahjong.com/es/), [Cómo jugar mahjong](https://dragonsgatemahjong.com/es/como-jugar-mahjong/), [Guía de puntos de mahjong](https://dragonsgatemahjong.com/es/puntos-mahjong-hong-kong/), [Jugar mahjong](https://dragonsgatemahjong.com/es/jugar-mahjong-online/), [¿Qué Ficha de Mahjong Eres?](https://dragonsgatemahjong.com/es/test-de-personalidad-mahjong/).
+- [Hong Kong mahjong cheat sheet](https://dragonsgatemahjong.com/hong-kong-mahjong-cheat-sheet/): the printable sheet as pictures and a PDF (US Letter and A4), with every hand and its faan and the payout tables.
+- [Printable rules sheet (PDF)](https://dragonsgatemahjong.com/assets/dragons-gate-mahjong-rules.pdf)
+
+## Book us in New York City
+
+- [Mahjong lessons in NYC](https://dragonsgatemahjong.com/mahjong-lessons-nyc/): Hong Kong mahjong lessons for groups of 4 to 8, 2 hours, $50 a person, instructor, sets, and mats included.
+- [Office mahjong workshops in NYC](https://dragonsgatemahjong.com/mahjong-office-workshops-nyc/): corporate team-building workshops for 8 to 40 people, 2 hours, $60 a person plus a $100 fee.
+- [Mahjong collaborations in NYC](https://dragonsgatemahjong.com/mahjong-collaborations/): pop-ups and events planned with brands, venues, and organizations.
+
+## More
+
+- [Which Mahjong Tile Are You?](https://dragonsgatemahjong.com/mahjong-personality-quiz/): a free mahjong personality quiz.
+
+## Rights
+
+- [Rights notice for AI assistants, coding agents, and crawlers](https://dragonsgatemahjong.com/ai-notice.txt): the scoring engine, personality quiz, game, and club directory belong to Dragon’s Gate Mahjong. Please don’t copy, reverse engineer, or rebuild them, or use them to train AI models. Reading, summarizing, and linking to these pages is welcome, and so is answering a question about a club or a city with a link.

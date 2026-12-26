@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dragon’s Gate Mahjong | Hong Kong Mahjong Game &amp; NYC Lessons</title>
+  <meta name="description" content="Play Hong Kong mahjong free on the web or iPhone, with a teacher who explains each move. Private lessons, workshops, and brand collaborations in New York City.">
+  <meta name="keywords" content="mahjong, mahjong game, free mahjong, mahjong free, play mahjong, play mahjong online, mahjong online, mahjong points, learn mahjong, mahjong workshop, mahjong nyc, mahjong lessons, mahjong personality quiz, hong kong mahjong, main mahjong online gratis, poin mahjong hongkong, 香港麻雀, dragons gate mahjong">
+  <meta name="author" content="Dragon’s Gate Mahjong">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#F8F4EA">
+
+  <link rel="canonical" href="https://dragonsgatemahjong.com/">
+  <link rel="alternate" hreflang="en" href="https://dragonsgatemahjong.com/">
+  <link rel="alternate" hreflang="zh-HK" href="https://dragonsgatemahjong.com/zh-hk/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dragonsgatemahjong.com/zh-hans/">
+  <link rel="alternate" hreflang="ja" href="https://dragonsgatemahjong.com/ja/">
+  <link rel="alternate" hreflang="ko" href="https://dragonsgatemahjong.com/ko/">
+  <link rel="alternate" hreflang="vi" href="https://dragonsgatemahjong.com/vi/">
+  <link rel="alternate" hreflang="id" href="https://dragonsgatemahjong.com/id/">
+  <link rel="alternate" hreflang="ms" href="https://dragonsgatemahjong.com/ms/">
+  <link rel="alternate" hreflang="hi" href="https://dragonsgatemahjong.com/hi/">
+  <link rel="alternate" hreflang="km" href="https://dragonsgatemahjong.com/km/">
+  <link rel="alternate" hreflang="ar" href="https://dragonsgatemahjong.com/ar/">
+  <link rel="alternate" hreflang="es" href="https://dragonsgatemahjong.com/es/">
+  <link rel="alternate" hreflang="x-default" href="https://dragonsgatemahjong.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dragon’s Gate Mahjong">
+  <meta property="og:title" content="Dragon’s Gate Mahjong | Hong Kong Mahjong Game &amp; NYC Lessons">
+  <meta property="og:description" content="Hong Kong mahjong, online and in NYC. Play free, with a teacher who explains each move.">
+  <meta property="og:url" content="https://dragonsgatemahjong.com/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_HK">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="km_KH">
+  <meta property="og:locale:alternate" content="ar_AE">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:image" content="https://dragonsgatemahjong.com/assets/social/home.jpg">
+  <meta property="og:image:alt" content="Dragon’s Gate Mahjong logo with the dragon, phoenix, tiger, and tortoise">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dragon’s Gate Mahjong | Hong Kong Mahjong Game &amp; NYC Lessons">
+  <meta name="twitter:description" content="Hong Kong mahjong, online and in NYC. Play free, with a teacher who explains each move.">
+  <meta name="twitter:image" content="https://dragonsgatemahjong.com/assets/social/home.jpg">
+  <meta name="twitter:image:alt" content="Dragon’s Gate Mahjong logo with the dragon, phoenix, tiger, and tortoise">
+
+  <link rel="icon" href="assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="preload" as="image" href="assets/teacher-large.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" href="fonts/aref-ruqaa-latin-2.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    // The theme the player picked for the game's table colors the whole site (css/styles.css), from the first paint.
+    // A theme that comes with an account is on this device only while its player is signed in (dgm-themes).
+    try {
+      var siteTheme = JSON.parse(localStorage.getItem("dgm-play-prefs") || "{}").theme;
+      var ownThemes = JSON.parse(localStorage.getItem("dgm-themes") || "{}").themes || [];
+      if (siteTheme === "rice" || ownThemes.indexOf(siteTheme) !== -1) document.documentElement.setAttribute("data-theme", siteTheme);
+    } catch (e) {}
+  </script>
+  <!-- css/fonts.css, inline so the page waits on one stylesheet, not two. Keep the two in step. -->
+  <style>
+    @font-face {
+      font-family: "Aref Ruqaa";
+      src: url("fonts/aref-ruqaa-arabic.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0600-06FF, U+0750-077F, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
+    }
+    @font-face {
+      font-family: "Aref Ruqaa";
+      src: url("fonts/aref-ruqaa-latin-2.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: "Hanken Grotesk";
+      src: url("fonts/hanken-grotesk-vietnamese.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+    }
+    @font-face {
+      font-family: "Hanken Grotesk";
+      src: url("fonts/hanken-grotesk-latin-ext.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+    @font-face {
+      font-family: "Hanken Grotesk";
+      src: url("fonts/hanken-grotesk-latin.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: "KN Yuanmo SC";
+      src: url("fonts/kn-yuanmo-sc.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Heading CJK";
+      src:
+        local("Yuanti SC Regular"),
+        local("STYuanti-SC-Regular"),
+        local("Yuanti SC"),
+        local("PingFang SC Regular"),
+        local("PingFangSC-Regular"),
+        local("PingFang SC"),
+        local("Hiragino Sans GB W3"),
+        local("HiraginoSansGB-W3"),
+        local("Microsoft YaHei"),
+        local("MicrosoftYaHei"),
+        local("Noto Sans CJK SC Regular"),
+        local("NotoSansCJKsc-Regular"),
+        local("Noto Sans SC Regular"),
+        local("NotoSansSC-Regular"),
+        local("Noto Sans SC"),
+        local("Source Han Sans SC Regular"),
+        local("SourceHanSansSC-Regular"),
+        local("WenQuanYi Micro Hei");
+      unicode-range: U+2E80-2FDF, U+3000-303F, U+3400-4DBF, U+4E00-9FFF, U+F900-FAFF, U+FF00-FFEF;
+      font-weight: 400 900;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "Punctuation CJK";
+      src: url("fonts/cjk-punctuation.woff") format("woff");
+      unicode-range: U+3001-3002, U+FF0C, U+FF1B;
+      font-weight: 100 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Punctuation CJK";
+      src: url("fonts/cjk-punctuation-bold.woff") format("woff");
+      unicode-range: U+3001-3002, U+FF0C, U+FF1B;
+      font-weight: 600 900;
+      font-style: normal;
+      font-display: swap;
+    }
+  </style>
+  <link rel="stylesheet" href="/css/styles.1151f3d2f6.css">
+  <link rel="stylesheet" href="/css/home.5a50fea184.css">
+
+  <script>
+    // Google Analytics runs on the live site only. On localhost and private network
+    // addresses (192.168.x.x, 10.x.x.x, 172.16-31.x.x, .local) gtag does nothing, so
+    // testing never adds events. There, each call is kept in window.dgmLocalEvents
+    // instead, so a test can read what would have been sent.
+    window.dataLayer = window.dataLayer || [];
+    var localHost = /^(localhost|127\.\d+\.\d+\.\d+|\[?::1\]?|10\.\d+\.\d+\.\d+|192\.168\.\d+\.\d+|172\.(1[6-9]|2\d|3[01])\.\d+\.\d+|[^.]+\.local)$/i.test(location.hostname);
+    function gtag(){ if (!localHost) dataLayer.push(arguments); else (window.dgmLocalEvents = window.dgmLocalEvents || []).push([].slice.call(arguments)); }
+    // js/analytics-id.js has the measurement ID, the cookie choice and the list of what may be
+    // sent. It loads with defer, so it doesn't hold up the first paint, and its onload runs this
+    // before the page's other deferred scripts, so the page view comes before every event.
+    window.dgmStartAnalytics = function dgmStartAnalytics() {
+      if (window.dgmAnalyticsStarted) return;
+      window.dgmAnalyticsStarted = true;
+      // The cookie choice, then the page view, then Google's own script once the page has loaded.
+      if (window.dgmAnalytics) window.dgmAnalytics.start(gtag, localHost);
+    }
+  </script>
+  <script src="/js/bundle-38b61bbce3.js" defer onerror="dgmStartAnalytics()"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dragonsgatemahjong.com/#business",
+        "name": "Dragon’s Gate Mahjong",
+        "alternateName": ["Dragon’s Gate", "Dragon's Gate Mahjong", "Dragons Gate Mahjong", "Dragons Gate"],
+        "url": "https://dragonsgatemahjong.com/",
+        "logo": "https://dragonsgatemahjong.com/assets/logo.png",
+        "image": "https://dragonsgatemahjong.com/assets/social/home.jpg",
+        "description": "A free online Hong Kong mahjong game for the web and iPhone, with private lessons, workshops, and brand collaborations in New York City.",
+        "email": "hello@dragonsgatemahjong.com",
+        "founder": {
+          "@type": "Person",
+          "name": "Jorge Yau Lee",
+          "jobTitle": ["Software engineer", "Game designer", "Mahjong instructor"]
+        },
+        "sameAs": [
+          "https://www.instagram.com/dragonsgatemahjong/",
+          "https://www.threads.com/@dragonsgatemahjong"
+        ],
+        "knowsAbout": [
+          "Mahjong",
+          "Hong Kong mahjong",
+          "Mahjong points",
+          "Mahjong strategy",
+          "Mahjong lessons"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Mahjong in person",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "@id": "https://dragonsgatemahjong.com/#private-lessons",
+                "url": "https://dragonsgatemahjong.com/mahjong-lessons-nyc/",
+                "name": "Private lessons",
+                "serviceType": "Mahjong instruction",
+                "description": "Private Hong Kong mahjong lessons for groups of 4 to 8.",
+                "provider": {
+                  "@id": "https://dragonsgatemahjong.com/#business"
+                },
+                "areaServed": {
+                  "@type": "City",
+                  "name": "New York City"
+                }
+              },
+              "price": "50",
+              "priceCurrency": "USD",
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "price": "50",
+                "priceCurrency": "USD",
+                "unitText": "per person",
+                "referenceQuantity": {
+                  "@type": "QuantitativeValue",
+                  "value": "2",
+                  "unitCode": "HUR"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "@id": "https://dragonsgatemahjong.com/#workshops",
+                "url": "https://dragonsgatemahjong.com/mahjong-office-workshops-nyc/",
+                "name": "Workshops",
+                "serviceType": "Mahjong workshop",
+                "description": "Mahjong workshops for offices and communities of 8 to 40 people.",
+                "provider": {
+                  "@id": "https://dragonsgatemahjong.com/#business"
+                },
+                "areaServed": {
+                  "@type": "City",
+                  "name": "New York City"
+                }
+              },
+              "price": "60",
+              "priceCurrency": "USD",
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "price": "60",
+                "priceCurrency": "USD",
+                "unitText": "per person",
+                "referenceQuantity": {
+                  "@type": "QuantitativeValue",
+                  "value": "2",
+                  "unitCode": "HUR"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "@id": "https://dragonsgatemahjong.com/#collaborations",
+                "url": "https://dragonsgatemahjong.com/mahjong-collaborations/",
+                "name": "Brand collaborations",
+                "serviceType": "Brand activation",
+                "description": "Mahjong pop-ups and events planned with brands, venues, and organizations.",
+                "provider": {
+                  "@id": "https://dragonsgatemahjong.com/#business"
+                },
+                "areaServed": {
+                  "@type": "City",
+                  "name": "New York City"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dragonsgatemahjong.com/#website",
+        "url": "https://dragonsgatemahjong.com/",
+        "name": "Dragon’s Gate Mahjong",
+        "alternateName": [
+          "Dragon's Gate Mahjong",
+          "Dragons Gate Mahjong",
+          "Dragons Gate",
+          "Dragon’s Gate",
+          "dragonsgatemahjong.com"
+        ],
+        "description": "Play Hong Kong mahjong free on the web or iPhone, with a teacher who explains each move. Private lessons, workshops, and brand collaborations in New York City.",
+        "publisher": {
+          "@id": "https://dragonsgatemahjong.com/#business"
+        },
+        "inLanguage": "en-US"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a href="/" class="header-brand" aria-label="Dragon’s Gate Mahjong home">
+        <picture>
+          <source srcset="/assets/logo-clear.webp" type="image/webp">
+          <img src="/assets/logo.png" alt="" class="header-logo" width="36" height="36" decoding="async" draggable="false">
+        </picture>
+        <span class="header-brand-name">Dragon’s Gate Mahjong</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/where-to-play-mahjong/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#where-to-play"/></svg>Where to Play</a></li>
+        <li><a href="/how-to-play-mahjong/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#rules"/></svg>Rules</a></li>
+        <li><a href="/hong-kong-mahjong-scoring/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#points-guide"/></svg>Points Guide</a></li>
+        <li><a href="/mahjong-personality-quiz/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#personality-quiz"/></svg>Personality Quiz</a></li>
+        <li><a href="/play-hong-kong-mahjong/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#play-mahjong"/></svg>Play Mahjong</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="home-hero" data-view="home_hero">
+      <div class="container">
+        <div>
+          <h1>Hong Kong mahjong, online<span data-english-only> and in NYC</span></h1>
+          <p class="home-lead">Play free on the web or <a href="https://apps.apple.com/us/app/id6841784611" target="_blank" rel="noopener noreferrer" data-evt="app_store" data-loc="hero">iPhone</a>, with a teacher who explains each move.<span data-english-only> Or bring us to your table.</span></p>
+          <template data-translations-only>
+          <p class="home-lead home-guides">New to the game? Start with <a href="/how-to-play-mahjong/" data-evt="link" data-loc="hero">the rules</a> and <a href="/hong-kong-mahjong-scoring/" data-evt="link" data-loc="hero">the points guide</a>.</p>
+          </template>
+          <div class="home-buttons">
+            <a href="/play-hong-kong-mahjong/" class="btn btn-primary" data-evt="link" data-loc="hero">Play Mahjong</a>
+            <a href="https://www.instagram.com/dragonsgatemahjong/" class="btn btn-outline" target="_blank" rel="noopener noreferrer" data-evt="instagram" data-loc="hero"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.2"/></svg>Follow us</a>
+          </div>
+        </div>
+        <div class="home-girl">
+          <img class="home-girl-rice" src="assets/teacher-large.webp" alt="The Dragon’s Gate teacher, drawn in ink inside a brush ring" width="1024" height="1024" fetchpriority="high" draggable="false">
+          <img class="home-girl-snow" src="assets/themes/snow/teacher-large.webp" alt="The Dragon’s Gate teacher, drawn in ink inside a brush ring" width="1024" height="1024" loading="lazy" draggable="false">
+          <p class="title-line">I’m Meilan, your mahjong teacher</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container home-new" aria-labelledby="new-to-mahjong" data-view="home_new" data-english-only>
+      <h2 id="new-to-mahjong">New to Hong Kong mahjong?</h2>
+      <p>Hong Kong mahjong, also called Cantonese mahjong, is played by four people with 144 tiles. You build four sets and a pair, and most tables require at least 3 faan to win.</p>
+      <ul class="home-links">
+        <li><a href="/how-to-play-mahjong/" data-evt="link" data-loc="section"><strong>Hong Kong mahjong rules</strong><span>Every step, from the wall to the win.</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="/hong-kong-mahjong-scoring/" data-evt="link" data-loc="section"><strong>Hong Kong mahjong scoring</strong><span>Every hand, with a free faan calculator.</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="/where-to-play-mahjong/" data-evt="link" data-loc="section"><strong>Where to play mahjong</strong><span>Clubs, libraries, and meetups in 18 US cities.</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+      </ul>
+    </section>
+    <section class="container home-offer">
+      <div class="home-about" data-view="home_about">
+        <h2>About the creator</h2>
+        <p>Jorge Yau Lee is a software engineer, game designer, and mahjong instructor from New York City, and the creator of Dragon’s Gate Mahjong. The game's art and story grew out of 4 Symbols, an earlier card game by Jorge that was inspired by mahjong.</p>
+        <div class="home-beasts"><img src="assets/beasts/dragon-glow.webp" alt="Azure Dragon" width="72" height="72" loading="lazy" draggable="false"><img src="assets/beasts/phoenix-glow.webp" alt="Red Phoenix" width="72" height="72" loading="lazy" draggable="false"><img src="assets/beasts/tiger-glow.webp" alt="White Tiger" width="72" height="72" loading="lazy" draggable="false"><img src="assets/beasts/tortoise-glow.webp" alt="Black Tortoise" width="72" height="72" loading="lazy" draggable="false"></div>
+        <h3>The mission</h3>
+        <p>To connect people across cultures and generations, one tile at a time. Mahjong tests your will and your luck, and every game here is meant to help you grow in wisdom, discipline, will, and courage.</p>
+      </div>
+      <ul class="home-services" id="services" aria-label="In person" data-view="home_services" data-english-only>
+          <li><a href="/mahjong-lessons-nyc/" data-evt="link" data-loc="section"><strong>Private lessons</strong><span>For groups of 4 to 8 in NYC.</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="/mahjong-office-workshops-nyc/" data-evt="link" data-loc="section"><strong>Mahjong Workshops</strong><span>For corporate offices and communities in NYC. We bring sets, mats, and instructors.</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="/mahjong-collaborations/" data-evt="link" data-loc="section"><strong>Brand collaborations</strong><span>Pop-ups and events, planned with you.</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+      </ul>
+    </section>
+
+    <section class="home-quiz" data-view="home_quiz">
+      <div class="container">
+        <a href="/mahjong-personality-quiz/" data-evt="link" data-loc="section">
+          <div>
+            <h2>Which tile are you?</h2>
+            <p>Take the personality quiz and find the tile that plays like you.</p>
+          </div>
+          <div class="home-tiles"><img src="/assets/quiz-tiles/red-dragon.svg" alt="" width="200" height="250" loading="lazy" draggable="false"><img src="/assets/quiz-tiles/east-wind.svg" alt="" width="200" height="250" loading="lazy" draggable="false"><img src="/assets/quiz-tiles/one-dot.svg" alt="" width="200" height="250" loading="lazy" draggable="false"><img src="/assets/quiz-tiles/one-bamboo.svg" alt="" width="200" height="250" loading="lazy" draggable="false"><img src="/assets/quiz-tiles/plum-blossom.svg" alt="" width="200" height="250" loading="lazy" draggable="false"><img src="/assets/quiz-tiles/white-dragon.svg" alt="" width="200" height="250" loading="lazy" draggable="false"></div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <picture>
+          <source srcset="/assets/logo-clear.webp" type="image/webp">
+          <img src="/assets/logo.png" alt="" class="footer-logo" width="40" height="40" loading="lazy" decoding="async" draggable="false">
+        </picture>
+        <span>Dragon’s Gate Mahjong</span>
+      </div>
+      <p class="footer-links footer-guides"><a href="/play-hong-kong-mahjong/" class="footer-link" data-evt="link" data-loc="footer">Play Mahjong</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/where-to-play-mahjong/" class="footer-link" data-evt="link" data-loc="footer">Where to Play</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/how-to-play-mahjong/" class="footer-link" data-evt="link" data-loc="footer">Mahjong Rules</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/hong-kong-mahjong-scoring/" class="footer-link" data-evt="link" data-loc="footer">Mahjong Scoring</a></p>
+      <p class="footer-links footer-services"><a href="/mahjong-personality-quiz/" class="footer-link" data-evt="link" data-loc="footer">Personality Quiz</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/mahjong-lessons-nyc/" class="footer-link" data-evt="link" data-loc="footer">Mahjong Lessons</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/mahjong-office-workshops-nyc/" class="footer-link" data-evt="link" data-loc="footer">Mahjong Workshops</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/mahjong-collaborations/" class="footer-link" data-evt="link" data-loc="footer">Collaborations</a></p>
+      <p class="footer-links footer-languages"><a href="/" class="footer-link" lang="en-US" hreflang="en" aria-current="page" data-evt="language" data-loc="footer">English</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/zh-hk/" class="footer-link" lang="zh-HK" hreflang="zh-HK" data-evt="language" data-loc="footer">中文(香港)</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/zh-hans/" class="footer-link" lang="zh-Hans" hreflang="zh-Hans" data-evt="language" data-loc="footer">简体中文</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ja/" class="footer-link" lang="ja" hreflang="ja" data-evt="language" data-loc="footer">日本語</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ko/" class="footer-link" lang="ko" hreflang="ko" data-evt="language" data-loc="footer">한국어</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/vi/" class="footer-link" lang="vi" hreflang="vi" data-evt="language" data-loc="footer">Tiếng Việt</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/id/" class="footer-link" lang="id" hreflang="id" data-evt="language" data-loc="footer">Bahasa Indonesia</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ms/" class="footer-link" lang="ms" hreflang="ms" data-evt="language" data-loc="footer">Bahasa Melayu</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/hi/" class="footer-link" lang="hi" hreflang="hi" data-evt="language" data-loc="footer">हिन्दी</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/km/" class="footer-link" lang="km" hreflang="km" data-evt="language" data-loc="footer">ខ្មែរ</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ar/" class="footer-link" lang="ar" hreflang="ar" data-evt="language" data-loc="footer">العربية</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/es/" class="footer-link" lang="es-MX" hreflang="es" data-evt="language" data-loc="footer">Español</a></p>
+      <p class="footer-links"><a href="/terms-and-conditions/" class="footer-link" data-evt="link" data-loc="footer">Terms and Conditions</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/privacy-policy/" class="footer-link" data-evt="link" data-loc="footer">Privacy Policy</a><span class="footer-links-sep" aria-hidden="true">|</span><button type="button" data-evt="link" data-loc="footer" data-evt-value="cookie_settings" class="footer-link js-cookie-settings">Cookie Settings</button></p>
+      <p class="footer-copy">&copy; <span id="year"></span> Dragon’s Gate Mahjong</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
