@@ -1,3 +1,3 @@
-# Dragons Gate Mahjong
+# Dragon's Gate Mahjong
 
-Dragons Gate Mahjong: the published website.
+Dragon's Gate Mahjong: the published website.
