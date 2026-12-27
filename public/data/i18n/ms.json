@@ -32,7 +32,7 @@
     "Quit game": "Keluar permainan",
     "Close": "Tutup",
     "Themes": "Tema",
-    "Rice Paper": "Kertas Xuan",
+    "Four Symbols": "Empat Simbol",
     "First Snow": "Salji Pertama",
     "Limited": "Terhad",
     "In use": "Sedang digunakan",
@@ -63,7 +63,7 @@
     "Your turn. Tap a tile twice to discard it.": "Giliran anda. Ketik jubin dua kali untuk membuangnya.",
     "The teacher is off. Tap the Teacher button at the top to turn it on.": "Guru dimatikan. Ketik butang Guru di atas untuk menghidupkannya.",
     "Feedback is on. After each move, the teacher tells you how it went.": "Ulasan dihidupkan. Selepas setiap langkah, guru memberitahu prestasi anda.",
-    "Meilan gives advice here on your turn and when you can claim a tile.": "Meilan memberi nasihat di sini pada giliran anda dan apabila anda boleh mengambil jubin.",
+    "Meilyn gives advice here on your turn and when you can claim a tile.": "Meilyn memberi nasihat di sini pada giliran anda dan apabila anda boleh mengambil jubin.",
     "Press T to turn the teacher on, then H picks its move.": "Tekan T untuk menghidupkan guru, kemudian H memilih langkahnya.",
     "Discard tile for feedback": "Buang jubin untuk ulasan",
     "Show hands": "Buka tangan",
@@ -100,7 +100,7 @@
     "Win on East Wind.": "Menang pada Angin Timur.",
     "Nice! Now watch the other players take their turns.": "Bagus! Sekarang tengok pemain lain mengambil giliran mereka.",
     "Well done: you won your first hand!": "Syabas: anda memenangi tangan pertama anda!",
-    "Welcome! I'm Meilan, your teacher. Let's play one hand of Hong Kong Mahjong together, one small step at a time.": "Selamat datang! Saya Meilan, guru anda. Mari kita main satu tangan Mahjong Hong Kong bersama-sama, selangkah demi selangkah.",
+    "Welcome! I'm Meilyn, your teacher. Let's play one hand of Hong Kong Mahjong together, one small step at a time.": "Selamat datang! Saya Meilyn, guru anda. Mari kita main satu tangan Mahjong Hong Kong bersama-sama, selangkah demi selangkah.",
     "At the beginning, every player announces and sets aside every flower and season tile they drew, starting with the player sitting in East.": "Pada permulaan, setiap pemain mengumumkan dan mengetepikan setiap jubin bunga dan musim yang ditarik, bermula dengan pemain yang duduk di Timur.",
     "Both have the number 1, and you sit on East, seat number 1, so they match your seat and each scores 1 faan: +2 faan.": "Kedua-duanya bernombor 1, dan anda duduk di Timur, tempat duduk nombor 1. Jadi kedua-duanya sepadan dengan tempat duduk anda dan setiap satu bernilai 1 faan: +2 faan.",
     "Press Replace flowers. They go in front of you face up, and you draw a new tile for each from the end of the wall.": "Tekan Ganti bunga. Jubin itu diletakkan terbuka di hadapan anda, dan anda menarik jubin baharu bagi setiap satu dari hujung dinding.",
@@ -941,7 +941,7 @@
   "tables": {
     "wind": { "East": "Timur", "South": "Selatan", "West": "Barat", "North": "Utara" },
     "windPlayer": { "East": "Pemain Timur", "South": "Pemain Selatan", "West": "Pemain Barat", "North": "Pemain Utara" },
-    "theme": { "Rice Paper": "Kertas Xuan", "First Snow": "Salji Pertama" },
+    "theme": { "Four Symbols": "Empat Simbol", "First Snow": "Salji Pertama" },
     "side": { "your right": "kanan anda", "across": "depan anda", "your left": "kiri anda" },
     "rowAction": { "Play": "Main ", "Playing now:": "Sedang dimainkan: " },
     "months": {
@@ -1664,7 +1664,7 @@
     "Game Developer": "Pembangun permainan",
     "Music": "Muzik",
     "Jorge Yau Lee is the founder of Dragon’s Gate Mahjong. He is a software engineer, game designer, and mahjong instructor from New York City. He builds backend systems, frontend web applications, and mobile apps. He also designs and trains AI models. Jorge also loves designing and developing games and bringing people together. He cares a lot about perfecting the user experience.": "Jorge Yau Lee ialah pengasas Dragon’s Gate Mahjong. Beliau ialah jurutera perisian, pereka permainan dan tenaga pengajar mahjong dari New York City. Beliau membina sistem backend, aplikasi web frontend dan aplikasi mudah alih. Beliau juga mereka bentuk dan melatih model AI. Jorge juga suka mereka bentuk dan membangunkan permainan serta menyatukan orang ramai. Beliau sangat mementingkan kesempurnaan pengalaman pengguna.",
-    "Dragon’s Gate Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three bots, with a teacher who suggests moves as you go and a short lesson to start you off. The app is free and works offline. Our mission is to connect people across cultures and generations, one tile at a time. Mahjong tests your will and your luck, and every game here is meant to help you grow in wisdom, discipline, will, and courage.": "Dragon’s Gate Mahjong hadir untuk membantu sesiapa sahaja belajar dan menikmati mahjong Hong Kong. Anda bermain satu permainan penuh menentang tiga bot, dengan guru yang mencadangkan langkah sepanjang permainan dan pelajaran ringkas untuk bermula. Aplikasi ini percuma dan boleh dimainkan di luar talian. Misi kami adalah untuk merapatkan orang daripada pelbagai budaya dan generasi, jubin demi jubin. Mahjong menguji tekad dan nasib anda, dan setiap permainan di sini bertujuan membantu anda menjadi lebih bijaksana, lebih berdisiplin, lebih cekal dan lebih berani.",
+    "Dragon’s Gate Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three bots, with a teacher who suggests moves as you go and a short lesson to start you off. The app is free and works offline. Our mission is to connect people across cultures and generations, one tile at a time. Mahjong tests your will and your luck, and every game here is meant to help you grow in wisdom, discipline, and courage.": "Dragon’s Gate Mahjong hadir untuk membantu sesiapa sahaja belajar dan menikmati mahjong Hong Kong. Anda bermain satu permainan penuh menentang tiga bot, dengan guru yang mencadangkan langkah sepanjang permainan dan pelajaran ringkas untuk bermula. Aplikasi ini percuma dan boleh dimainkan di luar talian. Misi kami adalah untuk merapatkan orang daripada pelbagai budaya dan generasi, jubin demi jubin. Mahjong menguji tekad dan nasib anda, dan setiap permainan di sini bertujuan membantu anda menjadi lebih bijaksana, lebih berdisiplin dan lebih berani.",
     "About Dragon’s Gate Mahjong": "Tentang Dragon’s Gate Mahjong",
     "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0.": "Muzik oleh Kevin MacLeod (incompetech.com), dilesenkan di bawah Creative Commons: By Attribution 4.0."
   }

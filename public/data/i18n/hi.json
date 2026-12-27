@@ -32,7 +32,7 @@
     "Quit game": "गेम छोड़ें",
     "Close": "बंद करें",
     "Themes": "थीम",
-    "Rice Paper": "राइस पेपर",
+    "Four Symbols": "चार प्रतीक",
     "First Snow": "पहली बर्फ़",
     "Limited": "सीमित",
     "In use": "इस्तेमाल में",
@@ -64,7 +64,7 @@
     "Pick one of your recent hands.": "अपने हाल के हाथों में से एक चुनें।",
     "The teacher is off. Tap the Teacher button at the top to turn it on.": "गुरु बंद है। उसे चालू करने के लिए ऊपर गुरु बटन पर टैप करें।",
     "Feedback is on. After each move, the teacher tells you how it went.": "फ़ीडबैक चालू है। हर चाल के बाद गुरु बताएगा कि वह कैसी रही।",
-    "Meilan gives advice here on your turn and when you can claim a tile.": "आपकी बारी पर और जब आप कोई टाइल ले सकते हैं, तब Meilan यहाँ सलाह देती हैं।",
+    "Meilyn gives advice here on your turn and when you can claim a tile.": "आपकी बारी पर और जब आप कोई टाइल ले सकते हैं, तब Meilyn यहाँ सलाह देती हैं।",
     "Press T to turn the teacher on, then H picks its move.": "गुरु चालू करने के लिए T दबाएँ, फिर H उसकी चाल चुनता है।",
     "Discard tile for feedback": "फ़ीडबैक के लिए टाइल फेंकें",
     "Show hands": "हाथ दिखाएँ",
@@ -97,7 +97,7 @@
     "Win on East Wind.": "पूर्वी हवा पर जीतें।",
     "Nice! Now watch the other players take their turns.": "बढ़िया! अब दूसरे खिलाड़ियों को अपनी बारी खेलते देखें।",
     "Well done: you won your first hand!": "शाबाश: आपने अपना पहला हाथ जीत लिया!",
-    "Welcome! I'm Meilan, your teacher. Let's play one hand of Hong Kong Mahjong together, one small step at a time.": "स्वागत है! मैं Meilan हूँ, आपकी गुरु। आइए हांगकांग माहजोंग का एक हाथ साथ खेलें, एक-एक छोटा कदम करके।",
+    "Welcome! I'm Meilyn, your teacher. Let's play one hand of Hong Kong Mahjong together, one small step at a time.": "स्वागत है! मैं Meilyn हूँ, आपकी गुरु। आइए हांगकांग माहजोंग का एक हाथ साथ खेलें, एक-एक छोटा कदम करके।",
     "At the beginning, every player announces and sets aside every flower and season tile they drew, starting with the player sitting in East.": "शुरुआत में हर खिलाड़ी अपनी खींची हुई हर फूल और ऋतु टाइल की घोषणा करके उसे अलग रखता है, पूर्व में बैठे खिलाड़ी से शुरू करके।",
     "Both have the number 1, and you sit on East, seat number 1, so they match your seat and each scores 1 faan: +2 faan.": "दोनों पर नंबर 1 है, और आप पूर्व में बैठे हैं, जो सीट नंबर 1 है, इसलिए दोनों आपकी सीट से मेल खाती हैं और हर एक 1 फ़ान देती है: +2 फ़ान।",
     "Press Replace flowers. They go in front of you face up, and you draw a new tile for each from the end of the wall.": "फूल बदलें दबाएँ। वे आपके सामने खुली रखी जाती हैं, और हर एक के बदले आप दीवार के आख़िरी सिरे से एक नई टाइल खींचते हैं।",
@@ -1025,7 +1025,7 @@
       "West": "पश्चिमी",
       "North": "उत्तरी"
     },
-    "theme": { "Rice Paper": "राइस पेपर", "First Snow": "पहली बर्फ़" },
+    "theme": { "Four Symbols": "चार प्रतीक", "First Snow": "पहली बर्फ़" },
     "side": {
       "your right": "आपके दाईं ओर",
       "across": "आपके सामने",
@@ -2512,7 +2512,7 @@
     "Draws": "ड्रॉ",
     "Average faan per win": "हर जीत के औसत फ़ान",
     "Biggest unlimited hand": "बिना लिमिट का सबसे बड़ा हाथ",
-    "Streaks": "लगातार जीत",
+    "Streaks": "लगातार दिन",
     "Current streak": "मौजूदा सिलसिला",
     "Best streak": "सबसे अच्छा सिलसिला",
     "Best full-game score": "पूरे गेम का सबसे अच्छा स्कोर",
@@ -2655,7 +2655,7 @@
     "Game Developer": "गेम डेवलपर",
     "Music": "संगीत",
     "Jorge Yau Lee is the founder of Dragon’s Gate Mahjong. He is a software engineer, game designer, and mahjong instructor from New York City. He builds backend systems, frontend web applications, and mobile apps. He also designs and trains AI models. Jorge also loves designing and developing games and bringing people together. He cares a lot about perfecting the user experience.": "Jorge Yau Lee, Dragon’s Gate Mahjong के संस्थापक हैं। वे न्यूयॉर्क सिटी के एक सॉफ़्टवेयर इंजीनियर, गेम डिज़ाइनर और माहजोंग प्रशिक्षक हैं। वे बैकएंड सिस्टम, फ़्रंटएंड वेब ऐप्लिकेशन और मोबाइल ऐप बनाते हैं। वे AI मॉडल डिज़ाइन और ट्रेन भी करते हैं। Jorge को गेम डिज़ाइन और डेवलप करना और लोगों को साथ लाना भी बहुत पसंद है। उन्हें यूज़र अनुभव को बेहतरीन बनाने की बहुत परवाह है।",
-    "Dragon’s Gate Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three bots, with a teacher who suggests moves as you go and a short lesson to start you off. The app is free and works offline. Our mission is to connect people across cultures and generations, one tile at a time. Mahjong tests your will and your luck, and every game here is meant to help you grow in wisdom, discipline, will, and courage.": "Dragon’s Gate Mahjong इसलिए है ताकि कोई भी हांगकांग माहजोंग सीख सके और उसका मज़ा ले सके। आप तीन बॉट के ख़िलाफ़ पूरा गेम खेलते हैं, साथ में एक गुरु जो खेलते-खेलते चालें सुझाता है और शुरुआत के लिए एक छोटा पाठ। ऐप मुफ़्त है और ऑफ़लाइन चलता है। हमारा मक़सद है एक-एक टाइल से, अलग-अलग संस्कृतियों और पीढ़ियों के लोगों को जोड़ना। माहजोंग आपकी इच्छाशक्ति और क़िस्मत, दोनों को परखता है, और यहाँ हर गेम इसलिए है कि आप समझदारी, अनुशासन, इच्छाशक्ति और साहस में आगे बढ़ें।",
+    "Dragon’s Gate Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three bots, with a teacher who suggests moves as you go and a short lesson to start you off. The app is free and works offline. Our mission is to connect people across cultures and generations, one tile at a time. Mahjong tests your will and your luck, and every game here is meant to help you grow in wisdom, discipline, and courage.": "Dragon’s Gate Mahjong इसलिए है ताकि कोई भी हांगकांग माहजोंग सीख सके और उसका मज़ा ले सके। आप तीन बॉट के ख़िलाफ़ पूरा गेम खेलते हैं, साथ में एक गुरु जो खेलते-खेलते चालें सुझाता है और शुरुआत के लिए एक छोटा पाठ। ऐप मुफ़्त है और ऑफ़लाइन चलता है। हमारा मक़सद है एक-एक टाइल से, अलग-अलग संस्कृतियों और पीढ़ियों के लोगों को जोड़ना। माहजोंग आपकी इच्छाशक्ति और क़िस्मत, दोनों को परखता है, और यहाँ हर गेम इसलिए है कि आप समझदारी, अनुशासन और साहस में आगे बढ़ें।",
     "About Dragon’s Gate Mahjong": "Dragon’s Gate Mahjong के बारे में",
     "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0.": "संगीत: Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 लाइसेंस के तहत।"
   }

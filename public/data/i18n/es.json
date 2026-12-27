@@ -32,7 +32,7 @@
     "Quit game": "Salir de la partida",
     "Close": "Cerrar",
     "Themes": "Temas",
-    "Rice Paper": "Papel de arroz",
+    "Four Symbols": "Cuatro Símbolos",
     "First Snow": "Primera nevada",
     "Limited": "Limitado",
     "In use": "En uso",
@@ -64,7 +64,7 @@
     "Pick one of your recent hands.": "Elige una de tus manos recientes.",
     "The teacher is off. Tap the Teacher button at the top to turn it on.": "La maestra está apagada. Toca el botón Maestra arriba para encenderla.",
     "Feedback is on. After each move, the teacher tells you how it went.": "Los comentarios están activados. Después de cada jugada, la maestra te dice cómo te fue.",
-    "Meilan gives advice here on your turn and when you can claim a tile.": "Aquí Meilan te da consejos en tu turno y cuando puedes tomar un descarte.",
+    "Meilyn gives advice here on your turn and when you can claim a tile.": "Aquí Meilyn te da consejos en tu turno y cuando puedes tomar un descarte.",
     "Press T to turn the teacher on, then H picks its move.": "Presiona T para encender la maestra; luego H elige su jugada.",
     "Discard tile for feedback": "Descarta una ficha para recibir comentarios",
     "Show hands": "Mostrar manos",
@@ -101,7 +101,7 @@
     "Win on East Wind.": "Gana con el Viento Este.",
     "Nice! Now watch the other players take their turns.": "¡Muy bien! Ahora mira cómo juegan su turno los demás.",
     "Well done: you won your first hand!": "Bien hecho: ¡ganaste tu primera mano!",
-    "Welcome! I'm Meilan, your teacher. Let's play one hand of Hong Kong Mahjong together, one small step at a time.": "¡Te doy la bienvenida! Soy Meilan, tu maestra. Juguemos juntos una mano de mahjong de Hong Kong, paso a paso.",
+    "Welcome! I'm Meilyn, your teacher. Let's play one hand of Hong Kong Mahjong together, one small step at a time.": "¡Te doy la bienvenida! Soy Meilyn, tu maestra. Juguemos juntos una mano de mahjong de Hong Kong, paso a paso.",
     "At the beginning, every player announces and sets aside every flower and season tile they drew, starting with the player sitting in East.": "Al principio, cada jugador anuncia y aparta todas las fichas de flor y de estación que robó, empezando por el jugador sentado en el Este.",
     "Both have the number 1, and you sit on East, seat number 1, so they match your seat and each scores 1 faan: +2 faan.": "Las dos tienen el número 1, y tú estás en el Este, el asiento número 1, así que corresponden a tu asiento y cada una suma 1 faan: +2 faan.",
     "Press Replace flowers. They go in front of you face up, and you draw a new tile for each from the end of the wall.": "Presiona Reponer flores. Quedan boca arriba delante de ti, y por cada una robas una ficha nueva del final del muro.",
@@ -940,7 +940,7 @@
   },
   "tables": {
     "wind": { "East": "Este", "South": "Sur", "West": "Oeste", "North": "Norte" },
-    "theme": { "Rice Paper": "Papel de arroz", "First Snow": "Primera nevada" },
+    "theme": { "Four Symbols": "Cuatro Símbolos", "First Snow": "Primera nevada" },
     "side": { "your right": "a tu derecha", "across": "enfrente", "your left": "a tu izquierda" },
     "rowAction": { "Play": "Reproducir ", "Playing now:": "Reproduciendo: " },
     "month": {
@@ -1790,7 +1790,7 @@
     "Game Developer": "Desarrollador del juego",
     "Music": "Música",
     "Jorge Yau Lee is the founder of Dragon’s Gate Mahjong. He is a software engineer, game designer, and mahjong instructor from New York City. He builds backend systems, frontend web applications, and mobile apps. He also designs and trains AI models. Jorge also loves designing and developing games and bringing people together. He cares a lot about perfecting the user experience.": "Jorge Yau Lee es el fundador de Dragon’s Gate Mahjong. Es ingeniero de software, diseñador de juegos e instructor de mahjong de la ciudad de Nueva York. Crea sistemas backend, aplicaciones web frontend y apps móviles. También diseña y entrena modelos de IA. A Jorge también le encanta diseñar y desarrollar juegos y reunir a la gente. Le importa mucho perfeccionar la experiencia de usuario.",
-    "Dragon’s Gate Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three bots, with a teacher who suggests moves as you go and a short lesson to start you off. The app is free and works offline. Our mission is to connect people across cultures and generations, one tile at a time. Mahjong tests your will and your luck, and every game here is meant to help you grow in wisdom, discipline, will, and courage.": "Dragon’s Gate Mahjong está aquí para ayudar a cualquiera a aprender y disfrutar del mahjong de Hong Kong. Juegas una partida completa contra tres bots, con una maestra que te sugiere jugadas sobre la marcha y una breve lección para empezar. La app es gratis y funciona sin conexión. Nuestra misión es unir a personas de distintas culturas y generaciones, ficha a ficha. El mahjong pone a prueba tu voluntad y tu suerte, y aquí cada partida está pensada para ayudarte a crecer en sabiduría, disciplina, voluntad y valentía.",
+    "Dragon’s Gate Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three bots, with a teacher who suggests moves as you go and a short lesson to start you off. The app is free and works offline. Our mission is to connect people across cultures and generations, one tile at a time. Mahjong tests your will and your luck, and every game here is meant to help you grow in wisdom, discipline, and courage.": "Dragon’s Gate Mahjong está aquí para ayudar a cualquiera a aprender y disfrutar del mahjong de Hong Kong. Juegas una partida completa contra tres bots, con una maestra que te sugiere jugadas sobre la marcha y una breve lección para empezar. La app es gratis y funciona sin conexión. Nuestra misión es unir a personas de distintas culturas y generaciones, ficha a ficha. El mahjong pone a prueba tu voluntad y tu suerte, y aquí cada partida está pensada para ayudarte a crecer en sabiduría, disciplina y valentía.",
     "About Dragon’s Gate Mahjong": "Acerca de Dragon’s Gate Mahjong",
     "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0.": "Música de Kevin MacLeod (incompetech.com), con licencia Creative Commons: By Attribution 4.0."
   }

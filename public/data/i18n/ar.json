@@ -32,7 +32,7 @@
     "Quit game": "إنهاء اللعبة",
     "Close": "إغلاق",
     "Themes": "المظاهر",
-    "Rice Paper": "ورق الأرز",
+    "Four Symbols": "الرموز الأربعة",
     "First Snow": "أول ثلج",
     "Limited": "محدود",
     "In use": "قيد الاستخدام",
@@ -63,7 +63,7 @@
     "Your turn. Tap a tile twice to discard it.": "دورك. اضغط على قطعة مرتين لترميها.",
     "The teacher is off. Tap the Teacher button at the top to turn it on.": "المعلّمة متوقفة. اضغط زر «المعلّمة» في الأعلى لتشغيلها.",
     "Feedback is on. After each move, the teacher tells you how it went.": "التقييم مفعّل. بعد كل حركة، تخبرك المعلّمة بمستواها.",
-    "Meilan gives advice here on your turn and when you can claim a tile.": "تقدّم Meilan نصائحها هنا في دورك وعندما يمكنك أخذ قطعة.",
+    "Meilyn gives advice here on your turn and when you can claim a tile.": "تقدّم Meilyn نصائحها هنا في دورك وعندما يمكنك أخذ قطعة.",
     "Press T to turn the teacher on, then H picks its move.": "اضغط T لتشغيل المعلّمة، ثم H لتختار حركتها.",
     "Discard tile for feedback": "ارمِ قطعة لتحصل على تقييم",
     "Show hands": "اكشف الأيدي",
@@ -100,7 +100,7 @@
     "Win on East Wind.": "فُز بريح الشرق.",
     "Nice! Now watch the other players take their turns.": "أحسنت! والآن شاهد اللاعبين الآخرين يلعبون أدوارهم.",
     "Well done: you won your first hand!": "أحسنت: فزت بيدك الأولى!",
-    "Welcome! I'm Meilan, your teacher. Let's play one hand of Hong Kong Mahjong together, one small step at a time.": "أهلًا بك! أنا Meilan، معلّمتك. لنلعب معًا يدًا واحدة من ماهجونغ هونغ كونغ، خطوة صغيرة في كل مرة.",
+    "Welcome! I'm Meilyn, your teacher. Let's play one hand of Hong Kong Mahjong together, one small step at a time.": "أهلًا بك! أنا Meilyn، معلّمتك. لنلعب معًا يدًا واحدة من ماهجونغ هونغ كونغ، خطوة صغيرة في كل مرة.",
     "At the beginning, every player announces and sets aside every flower and season tile they drew, starting with the player sitting in East.": "في البداية، يعلن كل لاعب كل قطع الأزهار والفصول التي سحبها ويضعها جانبًا، بدءًا من اللاعب الجالس في مقعد الشرق.",
     "Both have the number 1, and you sit on East, seat number 1, so they match your seat and each scores 1 faan: +2 faan.": "كلتاهما تحمل الرقم 1، وأنت تجلس في مقعد الشرق، وهو المقعد رقم 1، لذا تطابقان مقعدك وتكسب كل منهما 1 فان: +2 فان.",
     "Press Replace flowers. They go in front of you face up, and you draw a new tile for each from the end of the wall.": "اضغط «استبدل الأزهار». توضع أمامك مكشوفة، وتسحب قطعة جديدة بدل كل منها من نهاية الجدار.",
@@ -940,7 +940,7 @@
   },
   "tables": {
     "wind": { "East": "الشرق", "South": "الجنوب", "West": "الغرب", "North": "الشمال" },
-    "theme": { "Rice Paper": "ورق الأرز", "First Snow": "أول ثلج" },
+    "theme": { "Four Symbols": "الرموز الأربعة", "First Snow": "أول ثلج" },
     "side": { "your right": "على يمينك", "across": "المقابل", "your left": "على يسارك" },
     "rowAction": { "Play": "تشغيل ", "Playing now:": "قيد التشغيل: " },
     "month": {
@@ -1584,7 +1584,7 @@
     "Draws": "التعادلات",
     "Average faan per win": "متوسط الفان لكل فوز",
     "Biggest unlimited hand": "أكبر يد بلا حد أقصى",
-    "Streaks": "سلاسل الفوز",
+    "Streaks": "سلاسل الأيام",
     "Current streak": "السلسلة الحالية",
     "Best streak": "أفضل سلسلة",
     "Best full-game score": "أفضل نتيجة في لعبة كاملة",
@@ -1727,7 +1727,7 @@
     "Game Developer": "مطوّر اللعبة",
     "Music": "الموسيقى",
     "Jorge Yau Lee is the founder of Dragon’s Gate Mahjong. He is a software engineer, game designer, and mahjong instructor from New York City. He builds backend systems, frontend web applications, and mobile apps. He also designs and trains AI models. Jorge also loves designing and developing games and bringing people together. He cares a lot about perfecting the user experience.": "Jorge Yau Lee هو مؤسس Dragon’s Gate Mahjong. وهو مهندس برمجيات ومصمّم ألعاب ومدرّب ماهجونغ من مدينة نيويورك. يبني أنظمة الواجهة الخلفية وتطبيقات الويب الأمامية وتطبيقات الهاتف، كما يصمّم نماذج الذكاء الاصطناعي ويدرّبها. ويحب Jorge أيضًا تصميم الألعاب وتطويرها والجمع بين الناس، ويهتم كثيرًا بإتقان تجربة المستخدم.",
-    "Dragon’s Gate Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three bots, with a teacher who suggests moves as you go and a short lesson to start you off. The app is free and works offline. Our mission is to connect people across cultures and generations, one tile at a time. Mahjong tests your will and your luck, and every game here is meant to help you grow in wisdom, discipline, will, and courage.": "وُجدت Dragon’s Gate Mahjong لتساعد الجميع على تعلّم ماهجونغ هونغ كونغ والاستمتاع به. تلعب لعبة كاملة ضد ثلاثة روبوتات، مع معلّمة تقترح عليك النقلات أثناء اللعب ودرس قصير تبدأ به. التطبيق مجاني ويعمل دون اتصال. رسالتنا أن نقرّب بين الناس من مختلف الثقافات والأجيال، قطعةً قطعة. يختبر الماهجونغ عزيمتك وحظك، وكل لعبة هنا غايتها أن تزيدك حكمةً وانضباطًا وعزيمةً وشجاعة.",
+    "Dragon’s Gate Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three bots, with a teacher who suggests moves as you go and a short lesson to start you off. The app is free and works offline. Our mission is to connect people across cultures and generations, one tile at a time. Mahjong tests your will and your luck, and every game here is meant to help you grow in wisdom, discipline, and courage.": "وُجدت Dragon’s Gate Mahjong لتساعد الجميع على تعلّم ماهجونغ هونغ كونغ والاستمتاع به. تلعب لعبة كاملة ضد ثلاثة روبوتات، مع معلّمة تقترح عليك النقلات أثناء اللعب ودرس قصير تبدأ به. التطبيق مجاني ويعمل دون اتصال. رسالتنا أن نقرّب بين الناس من مختلف الثقافات والأجيال، قطعةً قطعة. يختبر الماهجونغ عزيمتك وحظك، وكل لعبة هنا غايتها أن تزيدك حكمةً وانضباطًا وشجاعة.",
     "About Dragon’s Gate Mahjong": "حول Dragon’s Gate Mahjong",
     "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0.": "الموسيقى من Kevin MacLeod (incompetech.com)، مرخّصة بموجب Creative Commons: By Attribution 4.0."
   }

@@ -64,7 +64,7 @@
     { "id": "roundHand", "match": "^(East|South|West|North) round · Hand (\\d+)$", "parts": ["wind", "n"] },
     { "id": "tilesLeft", "match": "^(\\d+) tiles? left$", "parts": ["n"] },
     { "id": "left", "match": "^(\\d+) left$", "parts": ["n"] },
-    { "id": "theme", "match": "^Theme: (Rice Paper|First Snow)$", "parts": ["color"] },
+    { "id": "theme", "match": "^Theme: (Four Symbols|First Snow)$", "parts": ["color"] },
     { "id": "modeVersion", "match": "^(Learn to play|Practice mode|Full game|Ranked) · (v.+)$", "parts": ["mode", "version"] },
     { "id": "selectedStrategy", "match": "^Selected strategy: (.+)$", "parts": ["name"] },
     { "id": "strategy", "match": "^Strategy: (.+)$", "parts": ["name"] },
@@ -921,7 +921,7 @@
     "Game Developer",
     "Music",
     "Jorge Yau Lee is the founder of Dragon’s Gate Mahjong. He is a software engineer, game designer, and mahjong instructor from New York City. He builds backend systems, frontend web applications, and mobile apps. He also designs and trains AI models. Jorge also loves designing and developing games and bringing people together. He cares a lot about perfecting the user experience.",
-    "Dragon’s Gate Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three bots, with a teacher who suggests moves as you go and a short lesson to start you off. The app is free and works offline. Our mission is to connect people across cultures and generations, one tile at a time. Mahjong tests your will and your luck, and every game here is meant to help you grow in wisdom, discipline, will, and courage.",
+    "Dragon’s Gate Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three bots, with a teacher who suggests moves as you go and a short lesson to start you off. The app is free and works offline. Our mission is to connect people across cultures and generations, one tile at a time. Mahjong tests your will and your luck, and every game here is meant to help you grow in wisdom, discipline, and courage.",
     "About Dragon’s Gate Mahjong",
     "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0."
   ]
