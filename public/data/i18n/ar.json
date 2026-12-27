@@ -845,10 +845,10 @@
     "Four Flowers": "الأزهار الأربع",
     "Four Seasons": "الفصول الأربعة",
     "Seven Robbing One": "سبعة تسرق واحدة",
-    "Eight Immortals Crossing the Sea": "الخالدون الثمانية يعبرون البحر",
+    "Eight Immortals Crossing the Sea": "الخالدون الثمانية",
     "Dragon Set": "بونغ التنين",
     "Seat or Round Wind": "ريح المقعد أو ريح الجولة",
-    "Eight Immortals": "الخالدون الثمانية يعبرون البحر"
+    "Eight Immortals": "الخالدون الثمانية"
   },
   "patterns": {
     "rulesIntro": "فُز بأربع مجموعات والعينين (زوج)، بقيمة {min} فان على الأقل. اجمع كل الأنماط التي في يدك، لكن احسب أعلى فان فقط في كل فئة. يد الحد الأقصى تساوي {limit} فان.",

@@ -841,10 +841,10 @@
     "Four Flowers": "चार फूल",
     "Four Seasons": "चार ऋतुएँ",
     "Seven Robbing One": "सात छीनें एक",
-    "Eight Immortals Crossing the Sea": "समुद्र पार करते आठ अमर",
+    "Eight Immortals Crossing the Sea": "आठ अमर",
     "Dragon Set": "ड्रैगन पुंग / कोंग",
     "Seat or Round Wind": "सीट / राउंड की हवा",
-    "Eight Immortals": "समुद्र पार करते आठ अमर"
+    "Eight Immortals": "आठ अमर"
   },
   "patterns": {
     "rulesIntro": "चार सेट और आँखों (एक जोड़ी) से जीतें, कम से कम {min} फ़ान के साथ। आपके हाथ में जितने पैटर्न हैं सबको जोड़ें, लेकिन हर समूह में सिर्फ़ सबसे ज़्यादा फ़ान वाला गिनें। लिमिट हाथ {limit} फ़ान का होता है।",

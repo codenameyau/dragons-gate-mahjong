@@ -845,10 +845,10 @@
     "Four Flowers": "Empat Bunga",
     "Four Seasons": "Empat Musim",
     "Seven Robbing One": "Seven Robbing One",
-    "Eight Immortals Crossing the Sea": "Eight Immortals Crossing the Sea",
+    "Eight Immortals Crossing the Sea": "Eight Immortals",
     "Dragon Set": "Pong / Kong Naga",
     "Seat or Round Wind": "Angin Tempat Duduk / Angin Pusingan",
-    "Eight Immortals": "Eight Immortals Crossing the Sea"
+    "Eight Immortals": "Eight Immortals"
   },
   "patterns": {
     "rulesIntro": "Menang dengan empat set dan sepasang mata, bernilai sekurang-kurangnya {min} faan. Jumlahkan setiap corak dalam tangan anda, tetapi kira faan tertinggi sahaja bagi setiap kumpulan. Tangan had bernilai {limit} faan.",

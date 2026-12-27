@@ -231,8 +231,9 @@
     "hand": {
       "if": "list",
       "then": { "each": "list", "as": "{.|hand}", "join": { "sep": ", ", "last": { "if": "n > 2", "then": ", and ", "else": " and " } } },
-      "else": { "if": "name", "then": "{name|mark}", "else": { "if": "key = meld", "then": "{.|meld}", "else": "{.|plan}" } }
+      "else": { "if": "name", "then": "{name|handName|mark}", "else": { "if": "key = meld", "then": "{.|meld}", "else": "{.|plan}" } }
     },
+    "handName": { "if": ". ~ ^Eight Immortals", "then": "Eight Immortals", "else": "{.}" },
     "meld": { "if": "tile", "then": [{ "if": "tile|tile ~ ^[AEIOU]", "then": "an ", "else": "a " }, "{tile|tile} meld"], "else": "{.|plan}" },
     "plan": {
       "if": "key|in:catalog",

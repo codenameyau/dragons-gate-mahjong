@@ -845,10 +845,10 @@
     "Four Flowers": "Cuatro Flores",
     "Four Seasons": "Cuatro Estaciones",
     "Seven Robbing One": "Seven Robbing One",
-    "Eight Immortals Crossing the Sea": "Eight Immortals Crossing the Sea",
+    "Eight Immortals Crossing the Sea": "Eight Immortals",
     "Dragon Set": "Pung / Kong de Dragón",
     "Seat or Round Wind": "Viento del Asiento / de la Ronda",
-    "Eight Immortals": "Eight Immortals Crossing the Sea"
+    "Eight Immortals": "Eight Immortals"
   },
   "patterns": {
     "rulesIntro": "Gana con cuatro grupos y los ojos (una pareja), con al menos {min} faan. Suma todas las jugadas de tu mano, pero de cada sección cuenta solo la de más faan. Una mano límite vale {limit} faan.",
