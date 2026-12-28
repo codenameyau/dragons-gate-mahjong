@@ -169,5 +169,15 @@
   "Play {board}, {level}": "Play {board}, {level}",
   "Locked": "Locked",
   "Sign up to play these boards.": "Sign up to play these boards.",
-  "Someone shared a puzzle with you": "Someone shared a puzzle with you"
+  "Someone shared a puzzle with you": "Someone shared a puzzle with you",
+  "My games": "My games",
+  "Games": "Games",
+  "Games played": "Games played",
+  "Won": "Won",
+  "On the table": "On the table",
+  "{n} tiles left": "{n} tiles left",
+  "Show more": "Show more",
+  "Getting your games": "Getting your games",
+  "No games yet. Play one, and it will be here.": "No games yet. Play one, and it will be here.",
+  "We can't reach the server right now, so some games may be missing.": "We can't reach the server right now, so some games may be missing."
 }

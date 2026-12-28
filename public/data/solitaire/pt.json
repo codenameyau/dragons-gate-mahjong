@@ -169,5 +169,15 @@
   "Play {board}, {level}": "Jogar {board}, {level}",
   "Locked": "Bloqueado",
   "Sign up to play these boards.": "Cadastre-se para jogar nestes tabuleiros.",
-  "Someone shared a puzzle with you": "Alguém compartilhou uma partida com você"
+  "Someone shared a puzzle with you": "Alguém compartilhou uma partida com você",
+  "My games": "Minhas partidas",
+  "Games": "Partidas",
+  "Games played": "Partidas jogadas",
+  "Won": "Vencida",
+  "On the table": "Na mesa",
+  "{n} tiles left": "Faltam {n} peças",
+  "Show more": "Mostrar mais",
+  "Getting your games": "Carregando suas partidas",
+  "No games yet. Play one, and it will be here.": "Nenhuma partida ainda. Jogue uma e ela aparecerá aqui.",
+  "We can't reach the server right now, so some games may be missing.": "Não conseguimos acessar o servidor agora, então podem faltar partidas."
 }
