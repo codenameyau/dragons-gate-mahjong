@@ -1,8 +1,8 @@
 {
   "links": [
     {
-      "label": "Where to Play",
-      "href": "/where-to-play-mahjong/"
+      "label": "Mahjong Solitaire",
+      "href": "/mahjong-solitaire/"
     },
     {
       "label": "Rules",
@@ -11,10 +11,6 @@
     {
       "label": "Points Guide",
       "href": "/hong-kong-mahjong-scoring/"
-    },
-    {
-      "label": "Personality Quiz",
-      "href": "/mahjong-personality-quiz/"
     },
     {
       "label": "Play Mahjong",

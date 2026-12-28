@@ -1,9 +1,10 @@
 # Dragon’s Gate Mahjong
 
-> Dragon’s Gate Mahjong is a free online Hong Kong mahjong game for the web and iPhone, with private lessons, workshops, and brand collaborations in New York City. Play four-player Hong Kong (Cantonese) mahjong in the browser against computer players or with friends, with a teacher who explains each move.
+> Dragon’s Gate Mahjong is a free online Hong Kong mahjong game for the web and iPhone, and a free mahjong solitaire game for the web, with private lessons, workshops, and brand collaborations in New York City. Play four-player Hong Kong (Cantonese) mahjong in the browser against computer players or with friends, with a teacher who explains each move.
 
 ## Play
 
+- [Mahjong Solitaire](https://dragonsgatemahjong.com/mahjong-solitaire/): a free tile-matching puzzle for one player, in the browser on phones and computers, with no ads. Every deal is random and can be won. A hint shows a pair that leads to a win, and undo and shuffle help when a board is stuck. There is no time limit. Level 1 needs no account, and a free account opens the levels after it. Where accounts are not offered (the EU, the UK, and Switzerland), players keep playing random boards without one. 12 boards, including the classic 144-tile turtle and a quick 72-tile one, each in four levels of difficulty, and each of their puzzles has a code to share. This is a different game from four-player mahjong. Also in [Spanish](https://dragonsgatemahjong.com/es/mahjong-solitario/), [French](https://dragonsgatemahjong.com/fr/mahjong-solitaire/), [German](https://dragonsgatemahjong.com/de/mahjong-solitaire/), and [Brazilian Portuguese](https://dragonsgatemahjong.com/pt/mahjong-solitaire/).
 - [Play mahjong online free](https://dragonsgatemahjong.com/play-hong-kong-mahjong/): four-player Hong Kong mahjong against three computer players, with a teacher who suggests discards, a guided lesson, real faan scoring (3 faan minimum, 13 faan limit), autosave, and offline play.
 - [Dragon’s Gate Mahjong for iPhone](https://apps.apple.com/us/app/id6841784611): the same game as an app.
 

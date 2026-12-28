@@ -10,7 +10,7 @@ plays with no delay. The cues that use them are `CUES` in `js/mahjong-game.js`.
 | --- | --- | --- |
 | `discard-1.wav`, `discard-2.wav`, `discard-3.wav` | made for the game: a tile set down on a wooden table, over `chip-lay-3` | Casino Audio, in part |
 | `draw-1.wav`, `draw-2.wav`, `draw-3.wav` | made for the game: a tap on bamboo | none |
-| `tap-1.wav`, `tap-2.wav`, `tap-3.wav` (a tile picked, a button) | made for the game: a fingertip on a tile | none |
+| `tap-1.wav`, `tap-2.wav`, `tap-3.wav` (a tile picked, a button; played lower when a tile leaves the points calculator's hand) | made for the game: a fingertip on a tile | none |
 | `wooden-fish.wav` (your turn, or a tile you can call) | made for the game: two knocks on a temple's wooden fish | none |
 | `scroll-open.wav` | made for the game: rice paper unrolling, then the roller stopping | none |
 | `ink-wash.wav`, `wind-breath.wav`, `brush-ring.wav`, `wind-land.wav` (the rest of the opening) | made for the game (the website's `scripts/make-opening-sounds.js`): a wet brush, a gust of mountain wind, a brush pulled round, and a wooden seal set down | none |

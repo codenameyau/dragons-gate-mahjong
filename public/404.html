@@ -42,13 +42,15 @@
     // A theme that comes with an account is on this device only while its player is signed in (dgm-themes).
     try {
       var siteTheme = JSON.parse(localStorage.getItem("dgm-play-prefs") || "{}").theme;
-      var ownThemes = JSON.parse(localStorage.getItem("dgm-themes") || "{}").themes || [];
+      var account = localStorage.getItem("dgm-themes");
+      if (account) document.documentElement.setAttribute("data-signed-in", ""); // the menu shows Profile, not Sign up
+      var ownThemes = JSON.parse(account || "{}").themes || [];
       if (siteTheme === "rice" || ownThemes.indexOf(siteTheme) !== -1) document.documentElement.setAttribute("data-theme", siteTheme);
     } catch (e) {}
   </script>
-  <link rel="stylesheet" href="/css/fonts.f4d5b52ede.css">
-  <link rel="stylesheet" href="/css/styles.de7f256b22.css">
-  <link rel="stylesheet" href="/css/404.f6c3a01674.css">
+  <link rel="stylesheet" href="/css/fonts.62b11ff4c5.css">
+  <link rel="stylesheet" href="/css/styles.b06819c19b.css">
+  <link rel="stylesheet" href="/css/404.8c0ba92001.css">
 </head>
 <body class="page-404">
   <header class="site-header" id="site-header">
@@ -66,12 +68,15 @@
         <span></span>
       </button>
       <ul class="nav-links">
-        <li><a href="/where-to-play-mahjong/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#where-to-play"/></svg>Where to Play</a></li>
+        <li><a href="/mahjong-solitaire/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#solitaire"/></svg>Mahjong Solitaire</a></li>
         <li><a href="/how-to-play-mahjong/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#rules"/></svg>Rules</a></li>
         <li><a href="/hong-kong-mahjong-scoring/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#points-guide"/></svg>Points Guide</a></li>
-        <li><a href="/mahjong-personality-quiz/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#personality-quiz"/></svg>Personality Quiz</a></li>
         <li><a href="/play-hong-kong-mahjong/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#play-mahjong"/></svg>Play Mahjong</a></li>
       </ul>
+      <div class="nav-account">
+        <a href="/account/sign-up/?back=/" class="btn btn-primary nav-signup" data-evt="account" data-loc="header" data-evt-value="sign_up">Sign up</a>
+        <a href="/account/player/" class="btn btn-white nav-profile" data-evt="account" data-loc="header" data-evt-value="profile"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7.5" r="4.5"/><path d="M3 21.5c0-5 4-8.5 9-8.5s9 3.5 9 8.5z"/></svg>Profile</a>
+      </div>
     </nav>
   </header>
   <main class="not-found">
@@ -111,7 +116,7 @@
       </a>
     </div>
   </main>
-  <script src="/js/bundle-9881b4005f.js" defer></script>
+  <script src="/js/bundle-2c726dc20a.js" defer></script>
   <script>
     (function () {
       var tiles = document.querySelectorAll(".not-found-tile");

@@ -79,14 +79,16 @@
     // A theme that comes with an account is on this device only while its player is signed in (dgm-themes).
     try {
       var siteTheme = JSON.parse(localStorage.getItem("dgm-play-prefs") || "{}").theme;
-      var ownThemes = JSON.parse(localStorage.getItem("dgm-themes") || "{}").themes || [];
+      var account = localStorage.getItem("dgm-themes");
+      if (account) document.documentElement.setAttribute("data-signed-in", ""); // the menu shows Profile, not Sign up
+      var ownThemes = JSON.parse(account || "{}").themes || [];
       if (siteTheme === "rice" || ownThemes.indexOf(siteTheme) !== -1) document.documentElement.setAttribute("data-theme", siteTheme);
     } catch (e) {}
   </script>
-  <link rel="stylesheet" href="/css/fonts.f4d5b52ede.css">
-  <link rel="stylesheet" href="/css/styles.de7f256b22.css">
-  <link rel="stylesheet" href="/css/privacy.55b033e805.css">
-  <link rel="stylesheet" href="/css/guides.0667f34658.css">
+  <link rel="stylesheet" href="/css/fonts.62b11ff4c5.css">
+  <link rel="stylesheet" href="/css/styles.b06819c19b.css">
+  <link rel="stylesheet" href="/css/privacy.9fc16caed9.css">
+  <link rel="stylesheet" href="/css/guides.db7e1c74ef.css">
 
   <script>
     // Google Analytics runs on the live site only. On localhost and private network
@@ -106,7 +108,7 @@
       if (window.dgmAnalytics) window.dgmAnalytics.start(gtag, localHost);
     }
   </script>
-  <script src="/js/bundle-c9c2cf53f4.js" defer onerror="dgmStartAnalytics()"></script>
+  <script src="/js/bundle-765ca7e449.js" defer onerror="dgmStartAnalytics()"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -229,9 +231,12 @@
       <ul class="nav-links">
         <li><a href="/ms/cara-main-mahjong/" class="nav-link" data-label="Rules"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#rules"/></svg>Peraturan</a></li>
         <li><a href="/ms/mata-mahjong-hong-kong/" class="nav-link" data-label="Points Guide"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#points-guide"/></svg>Panduan Mata</a></li>
-        <li><a href="/ms/kuiz-personaliti-mahjong/" class="nav-link" data-label="Personality Quiz"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#personality-quiz"/></svg>Kuiz Personaliti</a></li>
         <li><a href="/ms/main-mahjong-online/" class="nav-link" data-label="Play Mahjong"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#play-mahjong"/></svg>Main Mahjong</a></li>
       </ul>
+      <div class="nav-account">
+        <a href="/account/sign-up/?back=/ms/" class="btn btn-primary nav-signup" data-evt="account" data-loc="header" data-evt-value="sign_up">Daftar</a>
+        <a href="/account/player/" class="btn btn-white nav-profile" data-evt="account" data-loc="header" data-evt-value="profile"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7.5" r="4.5"/><path d="M3 21.5c0-5 4-8.5 9-8.5s9 3.5 9 8.5z"/></svg>Profil</a>
+      </div>
     </nav>
   </header>
 
