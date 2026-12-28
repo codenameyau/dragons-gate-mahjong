@@ -71,12 +71,12 @@
       if (siteTheme === "rice" || ownThemes.indexOf(siteTheme) !== -1) document.documentElement.setAttribute("data-theme", siteTheme);
     } catch (e) {}
   </script>
-  <link rel="stylesheet" href="/css/fonts.62b11ff4c5.css">
-  <link rel="stylesheet" href="/css/styles.b06819c19b.css">
-  <link rel="stylesheet" href="/css/privacy.9fc16caed9.css">
-  <link rel="stylesheet" href="/css/guides.db7e1c74ef.css">
-  <link rel="stylesheet" href="/css/solitaire.99d463c91c.css">
-  <link rel="stylesheet" href="/css/solitaire-page.9f1fb39482.css">
+  <link rel="stylesheet" href="/css/fonts.2609dc8881.css">
+  <link rel="stylesheet" href="/css/styles.98db98c3c5.css">
+  <link rel="stylesheet" href="/css/privacy.b0a5d8249f.css">
+  <link rel="stylesheet" href="/css/guides.1f5ab8bb89.css">
+  <link rel="stylesheet" href="/css/solitaire.e616e7e389.css">
+  <link rel="stylesheet" href="/css/solitaire-page.62f4df5a9b.css">
 
   <script>
     // Google Analytics runs on the live site only. On localhost and private network
@@ -96,7 +96,7 @@
       if (window.dgmAnalytics) window.dgmAnalytics.start(gtag, localHost);
     }
   </script>
-  <script src="/js/bundle-594db2aa2a.js" defer onerror="dgmStartAnalytics()"></script>
+  <script src="/js/bundle-bb6aa1196f.js" defer onerror="dgmStartAnalytics()"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -133,7 +133,7 @@
       "featureList": [
         "Every board is guaranteed winnable",
         "Free hints that lead to a win, free undo, and free solvable shuffles",
-        "12 classic and custom boards across 4 difficulty levels",
+        "30 layouts and 1,000 levels, from easy to expert",
         "Large, readable high-contrast tiles with full screen and corner markings",
         "No ads, no countdown timer, and nothing to download",
         "Saves your board automatically after every move",
@@ -182,7 +182,7 @@
           "name": "Is this mahjong solitaire free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, it's free to play, with nothing to download. You can play level 1 without an account, and a free account opens the levels after it. Where we don't offer accounts, such as the EU, the UK, and Switzerland, you can keep playing without one: pick any board and difficulty, and get a new deal each time. The levels themselves need an account."
+            "text": "Yes, it's free to play, with nothing to download. You can play levels 1 to 4 without an account, and a free account opens the levels after them. Where we don't offer accounts, such as the EU, the UK, and Switzerland, you can keep playing without one after level 4: pick a layout and difficulty, and get a new deal each time. Level 5 and up need an account."
           }
         },
         {
@@ -198,7 +198,7 @@
           "name": "Are there ads?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No — this is free mahjong with no ads. You won't see banners, videos, or ad pop-ups. After your first board, we do ask you to make a free account."
+            "text": "No — this is free mahjong with no ads. You won't see banners, videos, or ad pop-ups. When you finish a board, we do ask you to make a free account."
           }
         },
         {
@@ -206,7 +206,7 @@
           "name": "Can every game be won?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Each new game is dealt at random, but only in ways that can be won. That isn't true everywhere: in a study of ten million random turtle boards, about 3 in 100 couldn't be won, even with every tile in view. You can still get stuck by taking the wrong pair, so look before you match, or go back and try another pair."
+            "text": "Yes. Each new game is dealt at random, but only in ways that can be won. That isn't true everywhere: in a study of ten million random turtle layouts, about 3 in 100 couldn't be won, even with every tile in view. You can still get stuck by taking the wrong pair, so look before you match, or go back and try another pair."
           }
         },
         {
@@ -230,7 +230,7 @@
           "name": "Can I make the tiles bigger or easier to read?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Full screen hides everything but the game, so the tiles have more room. On a phone held upright, each board is taller and narrower to keep its tiles large. In Settings, Tile markings puts a letter or number in the corner of most tiles."
+            "text": "Yes. Full screen hides everything but the game, so the tiles have more room. On a phone held upright, each layout is taller and narrower to keep its tiles large. In Settings, Tile markings puts a letter or number in the corner of most tiles."
           }
         },
         {
@@ -280,7 +280,7 @@
       </button>
       <ul class="nav-links">
         <li><a href="/mahjong-solitaire/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#solitaire"/></svg>Mahjong Solitaire</a></li>
-        <li><a href="/how-to-play-mahjong/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#rules"/></svg>Rules</a></li>
+        <li><a href="/how-to-play-mahjong/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#rules"/></svg>4-Player Rules</a></li>
         <li><a href="/hong-kong-mahjong-scoring/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#points-guide"/></svg>Points Guide</a></li>
         <li><a href="/play-hong-kong-mahjong/" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/icons/menu.svg#play-mahjong"/></svg>Play Mahjong</a></li>
       </ul>
@@ -325,6 +325,7 @@
         <ul>
           <li><strong>Play at your own pace.</strong> The clock only counts up, so there's no rush.</li>
           <li><strong>See every tile clearly.</strong> Go full screen for a bigger board, and add a letter or number to the corner of most tiles.</li>
+          <li><strong>Pick from 30 layouts and 1,000 levels.</strong> The first four levels are open to everyone, and a free account opens the rest.</li>
           <li><strong>Win any board.</strong> From Easy to Expert, every deal can be cleared.</li>
           <li><strong>Get help that helps.</strong> A hint shows a pair that leads to a win. Stuck? Go back or shuffle.</li>
           <li><strong>Make every match yourself.</strong> The game never plays for you.</li>
@@ -349,27 +350,27 @@
       </section>
 
       <aside class="guide-cta ceremony" aria-label="Play mahjong">
-        <p class="guide-cta-title ceremony-title">Ready to play Hong Kong Mahjong?</p>
-        <p class="ceremony-text">It uses the same tiles, but it's a game for four. Play for free with friends, or against the computer with a teacher who can explain every move.</p>
+        <p class="guide-cta-title ceremony-title">Ready to play four-player mahjong?</p>
+        <p class="ceremony-text">Hong Kong mahjong uses the same tiles. Play for free with friends, or against the computer with a teacher who can explain every move.</p>
         <a href="/play-hong-kong-mahjong/" class="btn btn-primary ceremony-end" data-evt="link" data-loc="closing">Play Hong Kong Mahjong</a>
       </aside>
 
       <section aria-labelledby="faq" data-view="solitaire_faq">
         <h2 id="faq">Questions people ask</h2>
         <h3>Is this mahjong solitaire free?</h3>
-        <p>Yes, it's free to play, with nothing to download. You can play level 1 without an account, and a free account opens the levels after it. Where we don't offer accounts, such as the EU, the UK, and Switzerland, you can keep playing without one: pick any board and difficulty, and get a new deal each time. The levels themselves need an account.</p>
+        <p>Yes, it's free to play, with nothing to download. You can play levels 1 to 4 without an account, and a free account opens the levels after them. Where we don't offer accounts, such as the EU, the UK, and Switzerland, you can keep playing without one after level 4: pick a layout and difficulty, and get a new deal each time. Level 5 and up need an account.</p>
         <h3>Do I have to pay for hints, undo, or shuffles?</h3>
         <p>No. Play mahjong with free hints, free undo, and free shuffles — you never have to pay or watch a video ad to get unstuck. Every hint points to a pair on a real winning path, and every shuffle leaves a winnable board.</p>
         <h3>Are there ads?</h3>
-        <p>No — this is free mahjong with no ads. You won't see banners, videos, or ad pop-ups. After your first board, we do ask you to make a free account.</p>
+        <p>No — this is free mahjong with no ads. You won't see banners, videos, or ad pop-ups. When you finish a board, we do ask you to make a free account.</p>
         <h3>Can every game be won?</h3>
-        <p>Yes. Each new game is dealt at random, but only in ways that can be won. That isn't true everywhere: in <a data-evt="link" data-loc="text" href="https://www.math.ru.nl/~debondt/mjsolver.html" target="_blank" rel="noopener noreferrer">a study of ten million random turtle boards</a>, about 3 in 100 couldn't be won, even with every tile in view. You can still get stuck by taking the wrong pair, so look before you match, or go back and try another pair.</p>
+        <p>Yes. Each new game is dealt at random, but only in ways that can be won. That isn't true everywhere: in <a data-evt="link" data-loc="text" href="https://www.math.ru.nl/~debondt/mjsolver.html" target="_blank" rel="noopener noreferrer">a study of ten million random turtle layouts</a>, about 3 in 100 couldn't be won, even with every tile in view. You can still get stuck by taking the wrong pair, so look before you match, or go back and try another pair.</p>
         <h3>What do I do when I'm stuck?</h3>
         <p>Ask for a hint. It shows a pair that is part of a way to win, not just any match. If the board can't be won from where you are, the game offers to go back to the last point where it could. You can also shuffle the tiles that are left, and a shuffle always leaves a board you can win.</p>
         <h3>Is there a time limit?</h3>
         <p>No. The clock only shows how long you've played, and it stops when you leave the page.</p>
         <h3>Can I make the tiles bigger or easier to read?</h3>
-        <p>Yes. Full screen hides everything but the game, so the tiles have more room. On a phone held upright, each board is taller and narrower to keep its tiles large. In Settings, Tile markings puts a letter or number in the corner of most tiles.</p>
+        <p>Yes. Full screen hides everything but the game, so the tiles have more room. On a phone held upright, each layout is taller and narrower to keep its tiles large. In Settings, Tile markings puts a letter or number in the corner of most tiles.</p>
         <h3>Does the game ever play for me?</h3>
         <p>No. It never matches tiles on its own, even near the end. You pick every pair.</p>
         <h3>Will I lose my game or my progress?</h3>
