@@ -62,6 +62,7 @@
     { "id": "dayTime", "match": "^(Today|Yesterday), (\\d+):(\\d\\d) ([AP])M$", "parts": ["day", "h", "min", "ap"] },
     { "id": "dateTime", "match": "^(Sun|Mon|Tue|Wed|Thu|Fri|Sat), (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\\d+)(?:, (\\d{4}))?, (\\d+):(\\d\\d) ([AP])M$", "parts": ["weekday", "month", "day", "year", "h", "min", "ap"] },
     { "id": "roundHand", "match": "^(East|South|West|North) round · Hand (\\d+)$", "parts": ["wind", "n"] },
+    { "id": "roundName", "match": "^(East|South|West|North) round$", "parts": ["wind"] },
     { "id": "tilesLeft", "match": "^(\\d+) tiles? left$", "parts": ["n"] },
     { "id": "left", "match": "^(\\d+) left$", "parts": ["n"] },
     { "id": "theme", "match": "^Theme: (Four Symbols|First Snow)$", "parts": ["color"] },

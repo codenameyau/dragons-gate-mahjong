@@ -878,6 +878,7 @@
     "dayTime": [{ "select": "day", "cases": { "Today": "今日 " }, "else": "昨日 " }, "{.|h24}:{min}"],
     "dateTime": [{ "if": "year", "then": "{year}年" }, "{month|monthN}月{day}日（{weekday|in:weekday}） {.|h24}:{min}"],
     "roundHand": "{wind|in:wind}場 · 第{n}局",
+    "roundName": "{wind|in:wind}場",
     "tilesLeft": "残り{n}枚",
     "left": "残り{n}枚",
     "theme": "テーマ：{color|in:theme}",

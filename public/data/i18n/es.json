@@ -875,6 +875,7 @@
     "dayTime": [{ "select": "day", "cases": { "Today": "Hoy, " }, "else": "Ayer, " }, "{.|clock}"],
     "dateTime": ["{weekday|in:weekday} {day} {month|in:month}", { "if": "year", "then": " {year}" }, ", {.|clock}"],
     "roundHand": "Ronda {wind|in:wind} · Mano {n}",
+    "roundName": "Ronda {wind|in:wind}",
     "tilesLeft": { "select": "n", "cases": { "1": "Queda 1 ficha" }, "else": "Quedan {n} fichas" },
     "left": { "select": "n", "cases": { "1": "Queda 1" }, "else": "Quedan {n}" },
     "theme": "Tema: {color|in:theme}",

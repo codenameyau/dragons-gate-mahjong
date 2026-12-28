@@ -901,6 +901,7 @@
       ", {.|clock}"
     ],
     "roundHand": "{wind|in:windAdj} राउंड · हाथ {n}",
+    "roundName": "{wind|in:windAdj} राउंड",
     "tilesLeft": {
       "select": "n",
       "cases": {

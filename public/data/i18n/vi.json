@@ -870,6 +870,7 @@
     "dayTime": [{ "select": "day", "cases": { "Today": "Hôm nay, " }, "else": "Hôm qua, " }, "{.|clock}"],
     "dateTime": ["{weekday|in:weekday}, {day}/{month|monthN}", { "if": "year", "then": "/{year}" }, ", {.|clock}"],
     "roundHand": "Vòng {wind|in:wind} · Ván {n}",
+    "roundName": "Vòng {wind|in:wind}",
     "tilesLeft": "Còn {n} quân",
     "left": "Còn {n} quân",
     "theme": "Giao diện: {color|in:theme}",

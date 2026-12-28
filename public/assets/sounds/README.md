@@ -13,6 +13,7 @@ plays with no delay. The cues that use them are `CUES` in `js/mahjong-game.js`.
 | `tap-1.wav`, `tap-2.wav`, `tap-3.wav` (a tile picked, a button) | made for the game: a fingertip on a tile | none |
 | `wooden-fish.wav` (your turn, or a tile you can call) | made for the game: two knocks on a temple's wooden fish | none |
 | `scroll-open.wav` | made for the game: rice paper unrolling, then the roller stopping | none |
+| `ink-wash.wav`, `wind-breath.wav`, `brush-ring.wav`, `wind-land.wav` (the rest of the opening) | made for the game (the website's `scripts/make-opening-sounds.js`): a wet brush, a gust of mountain wind, a brush pulled round, and a wooden seal set down | none |
 | `step-back.wav`, `step-forward.wav` (the playback's Previous and Next) | made for the game: two wooden notes, down and up | none |
 | `temple-bowl.wav` (the wall runs out) | made for the game: a temple bowl tuned to the flower's chime | none |
 | `tile-discard.wav` | `chip-lay-3` (the duller, thump-like one; under a pung, a kong, and a kong landing) | [Casino Audio](https://kenney.nl/assets/casino-audio) |
@@ -27,7 +28,6 @@ plays with no delay. The cues that use them are `CUES` in `js/mahjong-game.js`.
 | `impact-kong.wav` | `impactMining_002` | Impact Sounds |
 | `tiles-reveal.wav` | `impactMining_003`, the whole clip (Show hands), only converted to mono WAV | Impact Sounds |
 
-Every sound but the flower's soft glass chime, the temple bowl, and the strings in the win's is something physical on
-the table (tiles, wood, bamboo, paper, mining-pick hits). A draw, a discard, and a tap have three takes each, played in
+Every sound but the flower's soft glass chime, the temple bowl, the opening's wind, and the strings in the win's is something physical on the table (tiles, wood, bamboo, paper, a brush, mining-pick hits). A draw, a discard, and a tap have three takes each, played in
 turn, so a sound heard hundreds of times never repeats exactly. The ones made for the game are synthesized (Jorge's
 picks, 2026-12-26).

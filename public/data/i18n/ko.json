@@ -880,6 +880,7 @@
       [{ "select": "ap", "cases": { "P": "오후 " }, "else": "오전 " }, "{h}:{min}"]
     ],
     "roundHand": "{wind|in:wind}장 · {n}국",
+    "roundName": "{wind|in:wind}장",
     "tilesLeft": "{n}장 남음",
     "left": "{n}장 남음",
     "theme": "테마: {color|in:theme}",

@@ -875,6 +875,7 @@
     "dayTime": [{ "select": "day", "cases": { "Today": "Hari ini, " }, "else": "Semalam, " }, "{.|clock}"],
     "dateTime": ["{weekday|in:weekday}, {day} {month|in:months}", { "if": "year", "then": " {year}" }, ", {.|clock}"],
     "roundHand": "Pusingan {wind|in:wind} · Tangan {n}",
+    "roundName": "Pusingan {wind|in:wind}",
     "tilesLeft": "Tinggal {n} jubin",
     "left": "Tinggal {n}",
     "theme": "Tema: {color|in:theme}",

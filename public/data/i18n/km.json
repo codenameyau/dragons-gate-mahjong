@@ -875,6 +875,7 @@
     "dayTime": [{ "select": "day", "cases": { "Today": "ថ្ងៃ\u200bនេះ" }, "else": "ម្សិលមិញ" }, " ម៉ោង {.|h24}:{min}"],
     "dateTime": ["{weekday|in:weekday} {day} {month|in:month}", { "if": "year", "then": " {year}" }, " ម៉ោង {.|h24}:{min}"],
     "roundHand": "ជុំ{wind|in:wind} · ដៃ\u200bទី {n}",
+    "roundName": "ជុំ{wind|in:wind}",
     "tilesLeft": "នៅ\u200bសល់ {n} គ្រាប់",
     "left": "សល់ {n}",
     "theme": "រចនាប័ទ្ម៖ {color|in:theme}",

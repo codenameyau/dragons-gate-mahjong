@@ -875,6 +875,7 @@
     "dayTime": [{ "select": "day", "cases": { "Today": "Hari ini, " }, "else": "Kemarin, " }, "{.|clock}"],
     "dateTime": ["{weekday|in:weekday}, {day} {month|in:month}", { "if": "year", "then": " {year}" }, ", {.|clock}"],
     "roundHand": "Putaran {wind|in:wind} · Tangan {n}",
+    "roundName": "Putaran {wind|in:wind}",
     "tilesLeft": "Sisa {n} tile",
     "left": "Sisa {n}",
     "theme": "Tema: {color|in:theme}",

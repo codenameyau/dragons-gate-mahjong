@@ -870,6 +870,7 @@
     "dayTime": [{ "select": "day", "cases": { "Today": "今日 " }, "else": "昨日 " }, "{.|h24}:{min}"],
     "dateTime": [{ "if": "year", "then": "{year}年" }, "{month|monthN}月{day}日 星期{weekday|in:weekday} {.|h24}:{min}"],
     "roundHand": "{wind|in:wind}圈 · 第 {n} 鋪",
+    "roundName": "{wind|in:wind}圈",
     "tilesLeft": "剩 {n} 隻",
     "left": "仲剩 {n} 隻",
     "theme": "主題：{color|in:theme}",

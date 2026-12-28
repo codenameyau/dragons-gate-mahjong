@@ -875,6 +875,7 @@
     "dayTime": [{ "select": "day", "cases": { "Today": "اليوم، " }, "else": "أمس، " }, "{.|clock}"],
     "dateTime": ["{weekday|in:weekday}، {day} {month|in:month}", { "if": "year", "then": " {year}" }, "، {.|clock}"],
     "roundHand": "جولة {wind|in:wind} · اليد {n}",
+    "roundName": "جولة {wind|in:wind}",
     "tilesLeft": "تبقّى {n|tilesN}",
     "left": "تبقّى {n}",
     "theme": "المظهر: {color|in:theme}",
