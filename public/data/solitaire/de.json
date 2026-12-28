@@ -18,6 +18,7 @@
   "New game": "Neues Spiel",
   "Full screen": "Vollbild",
   "Boards": "Spielfelder",
+  "Change board": "Spielfeld wechseln",
   "Settings": "Einstellungen",
   "No pairs left": "Keine Paare mehr",
   "You won!": "Gewonnen!",
@@ -179,5 +180,6 @@
   "Show more": "Mehr anzeigen",
   "Getting your games": "Deine Partien werden geladen",
   "No games yet. Play one, and it will be here.": "Noch keine Partien. Spiel eine, dann steht sie hier.",
-  "We can't reach the server right now, so some games may be missing.": "Der Server ist gerade nicht erreichbar, daher können Partien fehlen."
+  "We can't reach the server right now, so some games may be missing.": "Der Server ist gerade nicht erreichbar, daher können Partien fehlen.",
+  "Choose a board": "Spielfeld wählen"
 }

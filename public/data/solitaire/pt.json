@@ -18,6 +18,7 @@
   "New game": "Novo jogo",
   "Full screen": "Tela cheia",
   "Boards": "Tabuleiros",
+  "Change board": "Trocar tabuleiro",
   "Settings": "Configurações",
   "No pairs left": "Não há mais pares",
   "You won!": "Você venceu!",
@@ -179,5 +180,6 @@
   "Show more": "Mostrar mais",
   "Getting your games": "Carregando suas partidas",
   "No games yet. Play one, and it will be here.": "Nenhuma partida ainda. Jogue uma e ela aparecerá aqui.",
-  "We can't reach the server right now, so some games may be missing.": "Não conseguimos acessar o servidor agora, então podem faltar partidas."
+  "We can't reach the server right now, so some games may be missing.": "Não conseguimos acessar o servidor agora, então podem faltar partidas.",
+  "Choose a board": "Escolher um tabuleiro"
 }

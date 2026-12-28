@@ -18,6 +18,7 @@
   "New game": "Nouvelle partie",
   "Full screen": "Plein écran",
   "Boards": "Plateaux",
+  "Change board": "Changer de plateau",
   "Settings": "Réglages",
   "No pairs left": "Plus aucune paire",
   "You won!": "Gagné !",
@@ -179,5 +180,6 @@
   "Show more": "Voir plus",
   "Getting your games": "Chargement de vos parties",
   "No games yet. Play one, and it will be here.": "Aucune partie pour l’instant. Jouez-en une, et elle apparaîtra ici.",
-  "We can't reach the server right now, so some games may be missing.": "Impossible de joindre le serveur pour le moment : il peut manquer des parties."
+  "We can't reach the server right now, so some games may be missing.": "Impossible de joindre le serveur pour le moment : il peut manquer des parties.",
+  "Choose a board": "Choisir un plateau"
 }
