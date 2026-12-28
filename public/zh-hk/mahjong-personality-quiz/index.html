@@ -83,8 +83,8 @@
     } catch (e) {}
   </script>
   <link rel="stylesheet" href="/css/fonts.f4d5b52ede.css">
-  <link rel="stylesheet" href="/css/styles.1b1976e649.css">
-  <link rel="stylesheet" href="/css/tile-quiz.0e28723d85.css">
+  <link rel="stylesheet" href="/css/styles.de7f256b22.css">
+  <link rel="stylesheet" href="/css/tile-quiz.d0d61b2d8d.css">
 
   <script>
     // Google Analytics runs on the live site only. On localhost and private network
@@ -104,7 +104,7 @@
       if (window.dgmAnalytics) window.dgmAnalytics.start(gtag, localHost);
     }
   </script>
-  <script src="/js/bundle-319ed1152b.js" defer onerror="dgmStartAnalytics()"></script>
+  <script src="/js/bundle-3ece526dce.js" defer onerror="dgmStartAnalytics()"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -178,14 +178,14 @@
   <main id="tq-main" class="tq" data-screen="intro">
     <div class="container tq-stage">
 
-      <section id="tq-intro" class="tq-card tq-intro" aria-labelledby="tq-intro-title">
+      <section id="tq-intro" class="tq-intro ceremony" aria-labelledby="tq-intro-title">
         <div class="tq-parade" id="tq-parade" aria-hidden="true"></div>
         <p class="tq-unlock-note" id="tq-unlock-note" hidden></p>
         <p class="title-line">性格測驗</p>
         <h1 id="tq-intro-title" class="tq-title">你係邊隻麻雀牌？</h1>
-        <p class="tq-lead">12條題目，準到有啲尷尬。你係三元牌、風牌、一九牌、花牌，定係盒入面嗰隻「以防萬一」嘅空白牌？仲睇埋邊個係你嘅麻雀好拍檔同死對頭。</p>
-        <button type="button" class="btn btn-primary tq-start" id="tq-start">搵我隻牌</button>
-        <p class="tq-returning" id="tq-returning" hidden></p>
+        <p class="tq-lead ceremony-text">12條題目，準到有啲尷尬。你係三元牌、風牌、一九牌、花牌，定係盒入面嗰隻「以防萬一」嘅空白牌？仲睇埋邊個係你嘅麻雀好拍檔同死對頭。</p>
+        <button type="button" class="btn btn-primary tq-start ceremony-end" id="tq-start">搵我隻牌</button>
+        <p class="tq-returning ceremony-end" id="tq-returning" hidden></p>
       </section>
 
       <section id="tq-question" class="tq-card tq-question" hidden aria-live="polite">
@@ -208,13 +208,13 @@
       </section>
 
       <section id="tq-result" class="tq-result" hidden aria-labelledby="tq-result-name">
-        <div class="tq-card tq-result-hero">
+        <div class="tq-result-hero ceremony">
           <p class="tq-result-kicker" id="tq-result-kicker"></p>
           <h1 class="tq-result-name" id="tq-result-name"></h1>
           <p class="tq-result-title" id="tq-result-title"></p>
           <div class="tq-result-art" id="tq-result-art"></div>
           <p class="tq-result-tagline" id="tq-result-tagline"></p>
-          <div class="tq-share-actions tq-hero-actions">
+          <div class="tq-share-actions tq-hero-actions ceremony-end">
             <button type="button" class="btn btn-primary" id="tq-share">分享</button>
           </div>
         </div>
@@ -252,15 +252,15 @@
           </div>
         </div>
 
-        <aside class="guide-cta">
-          <p class="guide-cta-title">想真係打返你嗰隻牌？</p>
-          <a href="/zh-hk/play-hong-kong-mahjong/" class="btn btn-primary">免費網上玩</a>
+        <aside class="guide-cta ceremony">
+          <p class="guide-cta-title ceremony-title">想真係打返你嗰隻牌？</p>
+          <a href="/zh-hk/play-hong-kong-mahjong/" class="btn btn-primary ceremony-end">免費網上玩</a>
         </aside>
       </section>
 
-      <section class="tq-gallery" id="tq-gallery" aria-labelledby="tq-gallery-title" data-view="quiz_gallery">
-        <h2 id="tq-gallery-title" class="tq-subtitle">成副牌喺晒度</h2>
-        <p class="tq-muted">做完測驗先解鎖晒所有牌。之後撳任何一隻睇晒佢嘅底細，再傳俾<em>一睇就知</em>係嗰隻牌嘅朋友。</p>
+      <section class="tq-gallery ceremony" id="tq-gallery" aria-labelledby="tq-gallery-title" data-view="quiz_gallery">
+        <h2 id="tq-gallery-title" class="tq-subtitle ceremony-title">成副牌喺晒度</h2>
+        <p class="tq-muted ceremony-text">做完測驗先解鎖晒所有牌。之後撳任何一隻睇晒佢嘅底細，再傳俾<em>一睇就知</em>係嗰隻牌嘅朋友。</p>
         <ul class="tq-gallery-grid" id="tq-gallery-grid"><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/one-bamboo.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">一索</span><span class="tq-gallery-title">爆料小雀</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/nine-bamboo.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">九索</span><span class="tq-gallery-title">計劃狂魔</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/one-character.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">一萬</span><span class="tq-gallery-title">主角上身</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/nine-character.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">九萬</span><span class="tq-gallery-title">大花筒</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/one-dot.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">一筒</span><span class="tq-gallery-title">為食鬼</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/nine-dot.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">九筒</span><span class="tq-gallery-title">諗太多</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/green-dragon.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">發財</span><span class="tq-gallery-title">搵錢王</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/red-dragon.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">紅中</span><span class="tq-gallery-title">大魔王</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/white-dragon.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">白板</span><span class="tq-gallery-title">低調奢華</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/east-wind.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">東風</span><span class="tq-gallery-title">群組話事人</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/south-wind.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">南風</span><span class="tq-gallery-title">人形金毛</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/west-wind.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">西風</span><span class="tq-gallery-title">日落浪漫派</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/north-wind.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">北風</span><span class="tq-gallery-title">型格內向人</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/spring.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">春</span><span class="tq-gallery-title">重新出發</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/summer.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">夏</span><span class="tq-gallery-title">放假中</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/autumn.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">秋</span><span class="tq-gallery-title">秋日氛圍感</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/winter.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">冬</span><span class="tq-gallery-title">冬眠專家</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/plum-blossom.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">梅</span><span class="tq-gallery-title">東山再起</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/orchid.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">蘭</span><span class="tq-gallery-title">優雅擔當</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/chrysanthemum.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">菊</span><span class="tq-gallery-title">老靈魂</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/bamboo.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">竹</span><span class="tq-gallery-title">隨遇而安</span></a></li><li><a class="tq-gallery-item"><span class="tq-gallery-art"><img src="/assets/quiz-tiles/blank-tile.svg" alt="" width="200" height="250" class="tile-art" loading="lazy" decoding="async" draggable="false"></span><span class="tq-gallery-name">空白牌</span><span class="tq-gallery-title">後備牌</span></a></li></ul>
       </section>
     </div>
