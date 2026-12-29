@@ -71,6 +71,9 @@
       if (siteTheme === "rice" || ownThemes.indexOf(siteTheme) !== -1) document.documentElement.setAttribute("data-theme", siteTheme);
     } catch (e) {}
   </script>
+  <script>
+    if (/[?&]fs=1(&|$)/.test(location.search)) document.documentElement.classList.add("sol-big");
+  </script>
   <link rel="stylesheet" href="/css/fonts.7221715435.css">
   <link rel="stylesheet" href="/css/styles.4bbcd679ff.css">
   <link rel="stylesheet" href="/css/privacy.70d78a6eba.css">
@@ -96,7 +99,7 @@
       if (window.dgmAnalytics) window.dgmAnalytics.start(gtag, localHost);
     }
   </script>
-  <script src="/js/bundle-71e3111817.js" defer onerror="dgmStartAnalytics()"></script>
+  <script src="/js/bundle-4cf5ddb2af.js" defer onerror="dgmStartAnalytics()"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
