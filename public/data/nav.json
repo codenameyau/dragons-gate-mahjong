@@ -9,6 +9,10 @@
       "href": "/mahjong-personality-quiz/"
     },
     {
+      "label": "Daily Puzzle",
+      "href": "/mahjong-solitaire/?daily=1"
+    },
+    {
       "label": "4-Player Rules",
       "href": "/how-to-play-mahjong/"
     },
