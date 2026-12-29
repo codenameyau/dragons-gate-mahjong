@@ -1,0 +1,1 @@
+.game-title{margin-block:0;padding-block:0.4rem;font-family:var(--font-heading);font-size:clamp(1.35rem, 3vw, 1.7rem);font-weight:400;line-height:1.25;text-align:center}.guide-inner>section>:last-child{margin-bottom:0}.guide-tiles{gap:1rem 1.6rem}.guide-tiles .guide-meld img{width:52px}@media (max-width:480px){.guide-tiles{gap:.8rem 1rem}.guide-tiles .guide-meld img{width:42px}}
