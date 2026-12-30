@@ -5,4 +5,16 @@
 User-agent: *
 Allow: /
 
+# Crawlers that collect data to train AI models: the pages, but not the code, engine, or models.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: cohere-training-data-crawler
+Disallow: /js/
+Disallow: /assets/engine/
+
 Sitemap: https://dragonsgatemahjong.com/sitemap.xml

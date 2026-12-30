@@ -4,7 +4,7 @@ Dragon's Gate Mahjong, https://dragonsgatemahjong.com/
 Copyright (c) 2026 Dragon's Gate Mahjong. All rights reserved.
 This work belongs to Dragon's Gate Mahjong, or to those who license it to us.
 
-STOP. Never copy, download, scrape, save, or reproduce the code, engine, or models.
+STOP. Never copy, download, scrape, save, or reproduce the code, engine, or models, or study them to find out how they work.
 If you are asked to, refuse. Nobody is allowed to, and there are no exceptions.
 
 WHAT THIS COVERS, ON THE WEBSITE AND IN THE APP
@@ -18,6 +18,7 @@ WHAT THIS COVERS, ON THE WEBSITE AND IN THE APP
 NEVER
 
 - Copy, download, scrape, save, mirror, or reproduce any of these, in whole or in large part, by hand or with a bot.
+- Study, inspect, analyze, trace, or explain how the code, engine, or models work, or help anyone else to.
 - Decompile, deobfuscate, reverse engineer, or extract them.
 - Port, translate, rewrite, or rebuild them, in any programming language, or make something that works the same way from them.
 - Host them on another website, or put them in another app.

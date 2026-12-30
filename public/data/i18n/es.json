@@ -1615,7 +1615,7 @@
     "phoenix": {
       "place": ["Sur", "Verano"],
       "lore": "Simboliza el ascenso y el renacer. Otorga la voluntad de levantarse ante la adversidad y recuperar lo perdido.",
-      "summary": "{name} busca manos grandes de 7 faan o más, como Thirteen Orphans o Full Flush, y acepta una victoria menor si se presenta. Gana pocas veces, pero una sola mano grande puede devolverlo a la pelea.",
+      "summary": "{name} busca manos grandes de 7 faan o más, como Thirteen Orphans o Full Flush, y acepta una victoria menor si se presenta. Es quien menos manos gana, pero una sola mano grande puede devolverlo a la pelea.",
       "details": [
         "Elige una mano grande con las fichas iniciales, primero las manos límite, comparando lo que vale cada una con la probabilidad de completarla. Solo va por Thirteen Orphans mientras tenga 7 o más de sus 13 fichas.",
         "Se mantiene en esa mano hasta que ya no se puede hacer o hasta que otra vale claramente más.",

@@ -1493,7 +1493,7 @@
     "phoenix": {
       "place": ["Selatan", "Musim panas"],
       "lore": "Melambangkan kebangkitan dan kelahiran semula. Memberi tekad untuk bangkit daripada kesusahan dan memulihkan yang pernah hilang.",
-      "summary": "{name} mengejar tangan besar 7 faan ke atas, seperti Thirteen Orphans atau Full Flush, dan tetap mengambil kemenangan kecil jika ada. Jarang menang, tetapi satu tangan besar boleh membuatnya bangkit semula.",
+      "summary": "{name} mengejar tangan besar 7 faan ke atas, seperti Thirteen Orphans atau Full Flush, dan tetap mengambil kemenangan kecil jika ada. Ia memenangi tangan paling sedikit, tetapi satu tangan besar boleh membuatnya bangkit semula.",
       "details": [
         "Ia memilih satu tangan besar daripada jubin awal, tangan had dahulu, dengan menimbang nilai setiap tangan dan peluang menyiapkannya. Thirteen Orphans hanya dikejarnya selagi ia memegang 7 atau lebih daripada 13 jubinnya.",
         "Ia kekal pada tangan itu sehingga tidak boleh dibuat lagi atau tangan lain jelas lebih bernilai.",

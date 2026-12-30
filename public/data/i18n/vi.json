@@ -1446,7 +1446,7 @@
     "phoenix": {
       "place": ["Phương Nam", "Mùa hạ"],
       "lore": "Tượng trưng cho sự vươn lên và tái sinh. Ban ý chí để vượt qua nghịch cảnh và lấy lại những gì đã mất.",
-      "summary": "{name} săn bài lớn từ 7 faan trở lên, như Thập tam yêu hay Thanh nhất sắc, và vẫn ù bài nhỏ nếu có dịp. Ít thắng, nhưng chỉ một bài lớn là có thể vươn lên trở lại.",
+      "summary": "{name} săn bài lớn từ 7 faan trở lên, như Thập tam yêu hay Thanh nhất sắc, và vẫn ù bài nhỏ nếu có dịp. Thắng ít ván nhất, nhưng chỉ một bài lớn là có thể vươn lên trở lại.",
       "details": [
         "Nó chọn một bài lớn từ các quân ban đầu, ưu tiên các bài tối đa, cân nhắc giá trị của từng bài với khả năng làm xong. Nó chỉ làm Thập tam yêu khi còn giữ từ 7 quân trở lên trong 13 quân cần có.",
         "Nó theo bài đó cho đến khi không thể làm được nữa hoặc một bài khác rõ ràng đáng giá hơn.",
