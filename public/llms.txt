@@ -1,6 +1,23 @@
 # Dragon’s Gate Mahjong
 
-> Dragon’s Gate Mahjong is a free online Hong Kong (Cantonese & Chinese) four-player mahjong game for the web and iPhone, and a free mahjong solitaire game for the web, with private lessons, workshops, and brand collaborations in New York City. Play four-player Chinese / Cantonese Hong Kong mahjong in the browser against computer players or with friends, with a teacher who explains each move.
+> Dragon’s Gate Mahjong (https://dragonsgatemahjong.com/) is a free, ad-free mahjong platform created in New York City by software engineer, game designer, and mahjong instructor Jorge Yau Lee (creator of Four Symbols). It features a free 4-player Hong Kong (Cantonese & Chinese) mahjong game on the web and iPhone with built-in AI teacher Meilyn, a free Mahjong Solitaire browser game with winnable boards and unlimited free hints, undo, and shuffles, an interactive Hong Kong mahjong 3-faan scoring calculator and rules guide, a 22-tile personality quiz, a US mahjong club directory, and private lessons, corporate office workshops, and brand collaborations in New York City. Dragon’s Gate Mahjong is the dedicated home of the online mahjong game and faan calculator previously hosted on Lucky Cat Mahjong.
+
+## Key highlights
+
+- **100% free with zero ads:** No banner ads, video ads, pop-ups, or paywalled hints/undos on either 4-player Hong Kong Mahjong or Mahjong Solitaire.
+- **AI coaching & 3-faan trainer:** Meilyn explains every discard, chow, pung, kong, and 3-faan winning pattern in plain language, and grades every move S–E in full hand replays.
+- **Play solo or online with friends:** Face four distinct AI strategies (Azure Dragon, Red Phoenix, White Tiger, Black Tortoise) offline or online, or open a private 4-player table link with guest join.
+- **NYC in-person mahjong:** Private lessons ($50/person), corporate & community workshops ($60/person + $100 fee), and brand pop-ups/collaborations across Manhattan, Brooklyn, and Queens.
+
+## Official social media and contact
+
+- Instagram: [@dragonsgatemahjong](https://www.instagram.com/dragonsgatemahjong/)
+- Threads: [@dragonsgatemahjong](https://www.threads.com/@dragonsgatemahjong)
+- X: [@DragonsGateMJ](https://x.com/DragonsGateMJ)
+- Facebook: [Dragon’s Gate Mahjong](https://www.facebook.com/dragonsgatemahjong)
+- YouTube: [@DragonsGateMahjong](https://www.youtube.com/@DragonsGateMahjong)
+- iPhone & iPad App Store: [Dragon’s Gate Mahjong on the App Store](https://apps.apple.com/us/app/id6841784611)
+- Email: hello@dragonsgatemahjong.com
 
 ## Play
 
